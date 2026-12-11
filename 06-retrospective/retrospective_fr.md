@@ -1,0 +1,14 @@
+[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+
+# Retour d'Expérience : Lab 7
+
+## Ce qui a bien fonctionné
+- **Audit Basé sur les Risques :** Concentrer le plan d'audit sur les 5 principaux risques du registre a permis de ne pas perdre de temps sur des zones à faible risque. 
+- **Constats Fondés sur des Preuves :** La Non-Conformité Majeure (A.8.2) était indéniable car nous avons apporté des logs Active Directory montrant les Domain Admins se connectant à des sites web publics.
+
+## Ce que je ferais différemment
+- **Entretiens :** Lors d'un véritable audit, je passerais plus de temps à interroger les RH et les Services Généraux. Je me suis concentré sur l'IT dans cette simulation.
+- **Échantillonnage :** J'utiliserais une méthode d'échantillonnage statistique pour les revues d'accès, plutôt que de vérifier manuellement quelques comptes.
+
+## Risques Résiduels
+- L'audit suppose que les preuves fournies par l'équipe IT sont authentiques. Les auditeurs doivent vérifier l'intégrité des logs.
