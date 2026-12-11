@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](audit-plan_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](audit-plan_en.md) | 🇫🇷 Version Française
 
 # Plan d'Audit Interne ISO 27001
 

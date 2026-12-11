@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](non-conformity-report_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](non-conformity-report_fr.md) | 🇬🇧 English Version
 
 # Non-Conformity Register
 

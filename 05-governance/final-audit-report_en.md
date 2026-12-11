@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](final-audit-report_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](final-audit-report_fr.md) | 🇬🇧 English Version
 
 # ISO 27001 Internal Audit: Final Report
 
@@ -10,7 +10,7 @@
 ## 1. Executive Summary
 An internal audit of the Information Security Management System (ISMS) was conducted from December 15 to 19, 2026. The audit covered the Paris and London sites. The objective was to assess readiness for the upcoming external ISO 27001:2022 certification audit.
 
-Overall, the ISMS is well-structured. The risk assessment methodology (EBIOS RM) is robust, and management commitment is evident. However, **one Major Non-Conformity (MNC)** and **one Minor Non-Conformity (mNC)** were identified. These must be resolved before the external audit.
+Overall, the ISMS is well-structured. The risk assessment methodology (EBIOS RM) is strong, and management commitment is evident. However, **one Major Non-Conformity (MNC)** and **one Minor Non-Conformity (mNC)** were identified. These must be resolved before the external audit.
 
 ## 2. Findings Summary
 

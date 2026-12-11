@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](audit-methodology_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](audit-methodology_fr.md) | 🇬🇧 English Version
 
 # Audit Methodology (Based on ISO 19011)
 
