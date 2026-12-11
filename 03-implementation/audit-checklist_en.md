@@ -28,3 +28,4 @@
 ## A.8.8: Management of Technical Vulnerabilities
 - [ ] **Timely Patching:** Is there a process to identify and patch vulnerabilities in a timely manner? (Check: Vulnerability management policy).
 - [ ] **Evidence required:** A recent vulnerability scan report (e.g., Nessus) and the remediation tickets created from it.
+

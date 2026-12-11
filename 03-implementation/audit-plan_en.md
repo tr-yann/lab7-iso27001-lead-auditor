@@ -31,3 +31,4 @@
 ### Day 5: Closing
 - **09:00 - 11:00**: Consolidation of findings, evidence review.
 - **14:00 - 15:30**: Closing meeting with CISO to present preliminary findings.
+

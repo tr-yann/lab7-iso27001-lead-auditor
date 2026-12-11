@@ -12,3 +12,4 @@
 
 ## Residual Risks
 - The audit assumes the evidence provided by the IT team is genuine. Auditors must verify the integrity of the logs.
+

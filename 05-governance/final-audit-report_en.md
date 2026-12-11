@@ -31,3 +31,4 @@ Overall, the ISMS is well-structured. The risk assessment methodology (EBIOS RM)
 
 ## 4. Conclusion
 While the MNC is serious, it is easily fixable with a procedural change. Once the corrective actions are verified, I recommend proceeding with the external certification audit.
+

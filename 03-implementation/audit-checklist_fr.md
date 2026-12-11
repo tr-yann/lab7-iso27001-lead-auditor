@@ -28,3 +28,4 @@
 ## A.8.8 : Gestion des Vulnérabilités Techniques
 - [ ] **Patching Rapide :** Y a-t-il un processus pour identifier et corriger les vulnérabilités en temps voulu ? (Vérifier : Politique de gestion des vulnérabilités).
 - [ ] **Preuve requise :** Un rapport de scan de vulnérabilités récent (ex: Nessus) et les tickets de remédiation créés à partir de celui-ci.
+

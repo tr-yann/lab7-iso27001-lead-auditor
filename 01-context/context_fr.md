@@ -19,3 +19,4 @@ Une entité financière de taille moyenne cherche à obtenir la certification IS
 1. **Approche par les Risques :** L'audit doit se concentrer sur les contrôles qui protègent les actifs les plus critiques (identifiés dans le registre des risques).
 2. **Objectivité :** Les constats doivent être étayés par des preuves (documents, logs, entretiens), pas par des opinions.
 3. **Actionnable :** Le rapport final doit donner au CISO une feuille de route claire pour corriger les problèmes avant l'arrivée des auditeurs externes.
+

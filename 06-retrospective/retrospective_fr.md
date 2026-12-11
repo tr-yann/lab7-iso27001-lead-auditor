@@ -12,3 +12,4 @@
 
 ## Risques Résiduels
 - L'audit suppose que les preuves fournies par l'équipe IT sont authentiques. Les auditeurs doivent vérifier l'intégrité des logs.
+

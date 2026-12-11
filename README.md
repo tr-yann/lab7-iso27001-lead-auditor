@@ -3,7 +3,7 @@
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
 ## Business Problem
-An organization has implemented an Information Security Management System (ISMS) and claims to be compliant with ISO 27001:2022. Before the external certification body arrives, the CISO requires a thorough internal audit to identify gaps, non-conformities, and opportunities for improvement.
+An organization has put in placeed an Information Security Management System (ISMS) and claims to be compliant with ISO 27001:2022. Before the external certification body arrives, the CISO requires a thorough internal audit to identify gaps, non-conformities, and opportunities for improvement.
 
 ## Key Features
 - **Audit Methodology:** A clear methodology based on ISO 19011 (Guidelines for auditing management systems).
@@ -15,7 +15,7 @@ An organization has implemented an Information Security Management System (ISMS)
 ## Repository Structure
 - `01-context/`: Business problem and scope of the audit.
 - `02-architecture/`: Audit methodology and risk-based approach.
-- `03-implementation/`: The audit plan and checklist.
+- `03-put in placeation/`: The audit plan and checklist.
 - `04-operations/`: The non-conformity register.
 - `05-governance/`: The final audit report.
 
@@ -41,8 +41,9 @@ Une organisation a mis en œuvre un Système de Management de la Sécurité de l
 ## Structure du Répertoire
 - `01-context/` : Problème métier et périmètre de l'audit.
 - `02-architecture/` : Méthodologie d'audit et approche par les risques.
-- `03-implementation/` : Le plan d'audit et la checklist.
+- `03-put in placeation/` : Le plan d'audit et la checklist.
 - `04-operations/` : Le registre des non-conformités.
 - `05-governance/` : Le rapport d'audit final.
 
 </details>
+
