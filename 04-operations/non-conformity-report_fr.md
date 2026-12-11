@@ -1,0 +1,27 @@
+[🇬🇧 Read in English](non-conformity-report_en.md) | 🇫🇷 Version Française
+
+# Registre des Non-Conformités
+
+**Date de l'Audit :** 15-19 décembre 2026
+**Auditeur Principal :** Davy Yann Gbahou
+
+## Constat 1 : Non-Conformité Majeure (MNC)
+- **Contrôle :** A.8.2 (Droits d'Accès Privilégiés)
+- **Constat :** Trois administrateurs IT utilisent leurs comptes Domain Admin pour les tâches quotidiennes (consultation d'emails, navigation web) au lieu d'utiliser des comptes standard séparés.
+- **Preuve :** Les journaux d'audit Active Directory montrent les comptes Domain Admin se connectant à des sites web publics et à des emails personnels.
+- **Risque :** Si un admin clique sur un lien de phishing, tout le domaine est compromis car le malware hérite des privilèges Domain Admin.
+- **Action Corrective Requise :** Créer immédiatement des comptes utilisateurs standard pour les trois admins et restreindre les comptes Domain Admin à l'accès console serveur uniquement.
+
+## Constat 2 : Non-Conformité Mineure (mNC)
+- **Contrôle :** A.8.15 (Journalisation)
+- **Constat :** Les journaux du pare-feu ne sont conservés que pendant 30 jours, mais la Politique de Contrôle d'Accès stipule que les journaux doivent être conservés pendant 1 an (pour s'aligner sur les exigences DORA).
+- **Preuve :** La capture d'écran de la configuration du pare-feu montre un paramètre de rétention de 30 jours.
+- **Risque :** Incapacité d'enquêter sur des incidents survenus il y a plus de 30 jours, entraînant de potentielles amendes réglementaires.
+- **Action Corrective Requise :** Mettre à jour la configuration du pare-feu pour conserver les journaux pendant 1 an, ou intégrer le pare-feu au SIEM central.
+
+## Constat 3 : Opportunité d'Amélioration (OFI)
+- **Contrôle :** A.7.4 (Surveillance de la Sécurité Physique)
+- **Constat :** Les caméras CCTV à l'entrée du datacenter sont fonctionnelles, mais les images ne sont conservées que pendant 7 jours. Les meilleures pratiques de l'industrie suggèrent 30 jours.
+- **Preuve :** Entretien avec le Responsable des Installations.
+- **Risque :** Si une intrusion physique se produit, les preuves pourraient être écrasées avant le début de l'enquête.
+- **Action Corrective Requise :** Envisager une mise à niveau du stockage NVR pour permettre une rétention de 30 jours.
