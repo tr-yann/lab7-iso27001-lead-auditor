@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](soc2-trust-services-mapping_en.md) | 🇫🇷 Version Française
+﻿[Read in English](soc2-trust-services-mapping_en.md) | Version Française
 
 # Correspondance SOC 2 Trust Services Criteria et ISO 27001
 
@@ -36,3 +36,4 @@ Ce document met en correspondance les contrôles de l’Annexe A de l’ISO/IEC 
 ## Usage pour l’assurance client
 - Répondre aux questionnaires de sécurité et demandes de due diligence.
 - Fournir descriptions de contrôles, synthèses de preuves et statut de remédiation ; ne pas divulguer les logs bruts sensibles sans NDA.
+

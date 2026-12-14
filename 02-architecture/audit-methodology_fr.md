@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](audit-methodology_en.md) | 🇫🇷 Version Française
+﻿[Read in English](audit-methodology_en.md) | Version Française
 
 # Méthodologie d'Audit (Basée sur l'ISO 19011)
 
@@ -28,3 +28,4 @@ Pour aligner cet audit ISO 27001 sur un audit PASSI :
 2. **Référentiel :** L'audit doit croiser les contrôles de l'Annexe A de l'ISO 27001 avec le "Guide d'hygiène informatique" de l'ANSSI (40 mesures) et les lignes directrices sectorielles spécifiques (ex: pour la santé, la défense ou l'énergie).
 3. **Tests de Vulnérabilité :** Un audit PASSI va au-delà de la revue documentaire. Il exige des tests techniques actifs (tests d'intrusion) suivant la méthodologie de l'ANSSI (PASSI-01, PASSI-02), qui est plus stricte que les audits ISO 27001 standards.
 4. **Rapport :** Le rapport final doit être livré au format spécifique de l'ANSSI, incluant une classification des constats selon la grille de gravité de l'ANSSI.
+

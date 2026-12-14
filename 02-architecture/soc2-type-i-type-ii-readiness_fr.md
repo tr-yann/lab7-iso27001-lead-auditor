@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](soc2-type-i-type-ii-readiness_en.md) | 🇫🇷 Version Française
+﻿[Read in English](soc2-type-i-type-ii-readiness_en.md) | Version Française
 
 # Checklist de Préparation SOC 2 Type I et Type II
 
@@ -17,3 +17,4 @@ La sécurité est obligatoire ; Disponibilité, Intégrité du traitement, Confi
 - Fournir les preuves IAM, chiffrement, journalisation, réponse aux incidents, gestion des changements et fournisseurs.
 - Préparer l'assertion de la direction et la description du système.
 - Suivre les écarts et remédiations avant la fenêtre d'audit.
+

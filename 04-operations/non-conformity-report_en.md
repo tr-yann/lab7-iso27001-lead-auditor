@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](non-conformity-report_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](non-conformity-report_fr.md) | English Version
 
 # Non-Conformity Register
 
@@ -25,4 +25,5 @@
 - **Evidence:** Interview with the Facilities Manager.
 - **Risk:** If a physical breach occurs, the evidence might be overwritten before the investigation begins.
 - **Corrective Action Required:** Consider upgrading the NVR storage to allow for 30-day retention.
+
 

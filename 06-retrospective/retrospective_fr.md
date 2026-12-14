@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 7
 
@@ -12,4 +12,5 @@
 
 ## Risques Résiduels
 - L'audit suppose que les preuves fournies par l'équipe IT sont authentiques. Les auditeurs doivent vérifier l'intégrité des logs.
+
 

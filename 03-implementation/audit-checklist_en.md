@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](audit-checklist_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](audit-checklist_fr.md) | English Version
 
 # ISO 27001:2022 Audit Checklist
 
@@ -28,4 +28,5 @@
 ## A.8.8: Management of Technical Vulnerabilities
 - [ ] **Timely Patching:** Is there a process to identify and patch vulnerabilities in a timely manner? (Check: Vulnerability management policy).
 - [ ] **Evidence required:** A recent vulnerability scan report (e.g., Nessus) and the remediation tickets created from it.
+
 

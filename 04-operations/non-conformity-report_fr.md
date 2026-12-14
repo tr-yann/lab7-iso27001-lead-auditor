@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](non-conformity-report_en.md) | 🇫🇷 Version Française
+﻿[Read in English](non-conformity-report_en.md) | Version Française
 
 # Registre des Non-Conformités
 
@@ -25,4 +25,5 @@
 - **Preuve :** Entretien avec le Responsable des Installations.
 - **Risque :** Si une intrusion physique se produit, les preuves pourraient être écrasées avant le début de l'enquête.
 - **Action Corrective Requise :** Envisager une mise à niveau du stockage NVR pour permettre une rétention de 30 jours.
+
 

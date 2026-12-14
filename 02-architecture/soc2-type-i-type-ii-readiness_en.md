@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](soc2-type-i-type-ii-readiness_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](soc2-type-i-type-ii-readiness_fr.md) | English Version
 
 # SOC 2 Type I and Type II Readiness Checklist
 
@@ -17,3 +17,4 @@ Security is required; Availability, Processing Integrity, Confidentiality and Pr
 - Provide IAM, encryption, logging, incident-response, change-management and vendor-management evidence.
 - Prepare management assertion and system description.
 - Track gaps and remediation before the audit window.
+

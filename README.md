@@ -1,6 +1,6 @@
 ﻿# Lab 7: ISO 27001 Lead Auditor Simulation
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 An organization has put in placeed an Information Security Management System (ISMS) and claims to be compliant with ISO 27001:2022. Before the external certification body arrives, the CISO requires a thorough internal audit to identify gaps, non-conformities, and opportunities for improvement.
@@ -22,7 +22,7 @@ An organization has put in placeed an Information Security Management System (IS
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -48,8 +48,9 @@ Une organisation a mis en œuvre un Système de Management de la Sécurité de l
 </details>
 
 
-*Note (EN): Added SOC 2 Trust Services Criteria vs ISO 27001 mapping and evidence management guidance.*
-*Note (FR) : Ajout de la correspondance SOC 2 TSC / ISO 27001 et des bonnes pratiques de gestion des preuves.*
+
+
+
 
 
 

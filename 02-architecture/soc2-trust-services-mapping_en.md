@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](soc2-trust-services-mapping_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](soc2-trust-services-mapping_fr.md) | English Version
 
 # SOC 2 Trust Services Criteria vs ISO 27001 Mapping
 
@@ -36,3 +36,4 @@ This document maps ISO/IEC 27001:2022 Annex A controls to the SOC 2 Trust Servic
 ## Customer Assurance Use
 - Use this mapping to answer customer security questionnaires and due diligence requests.
 - Provide control descriptions, evidence summaries and remediation status; do not disclose sensitive raw logs unless required under NDA.
+

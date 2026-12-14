@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: Internal ISO 27001 Audit
 
@@ -19,4 +19,5 @@ A mid-sized financial entity is seeking ISO 27001:2022 certification to satisfy 
 1. **Risk-Based Approach:** The audit must focus on the controls that protect the most critical assets (identified in the risk register).
 2. **Objectivity:** Findings must be backed by evidence (documents, logs, interviews), not opinions.
 3. **Actionable:** The final report must give the CISO a clear roadmap to fix issues before the external auditors arrive.
+
 

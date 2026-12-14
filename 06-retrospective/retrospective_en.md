@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 7
 
@@ -12,4 +12,5 @@
 
 ## Residual Risks
 - The audit assumes the evidence provided by the IT team is genuine. Auditors must verify the integrity of the logs.
+
 

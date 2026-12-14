@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](final-audit-report_en.md) | 🇫🇷 Version Française
+﻿[Read in English](final-audit-report_en.md) | Version Française
 
 # Audit Interne ISO 27001 : Rapport Final
 
@@ -31,4 +31,5 @@ Dans l'ensemble, le SMSI est bien structuré. La méthodologie d'évaluation des
 
 ## 4. Conclusion
 Bien que la MNC soit grave, elle est facilement corrigeable par un changement de procédure. Une fois les actions correctives vérifiées, je recommande de procéder à l'audit de certification externe.
+
 

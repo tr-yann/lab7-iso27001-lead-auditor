@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](audit-plan_en.md) | 🇫🇷 Version Française
+﻿[Read in English](audit-plan_en.md) | Version Française
 
 # Plan d'Audit Interne ISO 27001
 
@@ -31,4 +31,5 @@
 ### Jour 5 : Clôture
 - **09:00 - 11:00** : Consolidation des constats, revue des preuves.
 - **14:00 - 15:30** : Réunion de clôture avec le CISO pour présenter les constats préliminaires.
+
 
