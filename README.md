@@ -51,3 +51,5 @@ Une organisation a mis en œuvre un Système de Management de la Sécurité de l
 *Note (EN): Added SOC 2 Trust Services Criteria vs ISO 27001 mapping and evidence management guidance.*
 *Note (FR) : Ajout de la correspondance SOC 2 TSC / ISO 27001 et des bonnes pratiques de gestion des preuves.*
 
+
+
