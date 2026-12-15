@@ -3,7 +3,9 @@
 # Non-Conformity Register
 
 **Audit Date:** December 15-19, 2026
-**Lead Auditor:** Davy Yann Gbahou
+**Lead Auditor:** Lead Auditor (simulation)
+
+> Fictional training scenario. All entities, evidence references and findings are illustrative; this is not a real audit report.
 
 ## Finding 1: Major Non-Conformity (MNC)
 - **Control:** A.8.2 (Privileged Access Rights)
