@@ -12,7 +12,7 @@
 - **Constat :** Trois administrateurs IT utilisent leurs comptes Domain Admin pour les tâches quotidiennes (consultation d'emails, navigation web) au lieu d'utiliser des comptes standard séparés.
 - **Preuve :** Les journaux d'audit Active Directory montrent les comptes Domain Admin se connectant à des sites web publics et à des emails personnels.
 - **Risque :** Si un admin clique sur un lien de phishing, tout le domaine est compromis car le malware hérite des privilèges Domain Admin.
-- **Action Corrective Requise :** Créer immédiatement des comptes utilisateurs standard pour les trois admins et restreindre les comptes Domain Admin à l'accès console serveur uniquement.
+- **Action Corrective Requise :** Fournir des comptes nominatifs distincts, standard et privilégiés ; interdire l'usage des sessions privilégiées pour la messagerie et la navigation courantes ; mettre en place une élévation temporaire lorsque cela est possible ; limiter les accès privilégiés à des postes d'administration durcis et approuvés ; réexaminer les appartenances aux groupes et surveiller les activités privilégiées. Vérifier l'efficacité par un nouvel échantillonnage.
 
 ## Constat 2 : Non-Conformité Mineure (mNC)
 - **Contrôle :** A.8.15 (Journalisation)
