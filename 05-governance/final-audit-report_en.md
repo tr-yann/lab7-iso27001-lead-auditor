@@ -21,7 +21,7 @@ Overall, the ISMS is well-structured. The risk assessment methodology (EBIOS RM)
 
 ### Minor Non-Conformity: A.8.15 (Logging)
 - **Issue:** Firewall logs are retained for 30 days instead of the 1-year requirement stated in the Access Control Policy.
-- **Risk:** Failure to investigate historical incidents; non-compliance with DORA.
+- **Risk:** Reduced forensic look-back against the organisation's own approved retention standard. This finding is not, by itself, evidence of a DORA breach; applicability and retention expectations must be assessed against the relevant legal and regulatory requirements.
 - **Deadline for Remediation:** February 1, 2027.
 
 ## 3. Strengths Identified
