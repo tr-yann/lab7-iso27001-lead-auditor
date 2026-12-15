@@ -19,7 +19,7 @@
 - **Constat :** La plateforme pare-feu conserve les journaux consultables pendant 30 jours, alors que la norme interne approuvée de journalisation et de surveillance exige 12 mois pour cette catégorie. Dans ce scénario, l'écart relève de la politique interne ; DORA ne fixe pas une durée universelle d'un an pour tous les journaux TIC.
 - **Preuve :** La capture d'écran de la configuration du pare-feu montre un paramètre de rétention de 30 jours.
 - **Risque :** Réduction de la capacité à enquêter sur des incidents au-delà de la période de consultation définie par l'organisation. Évaluer les besoins métier, juridiques, réglementaires et forensiques réels, ainsi que l'intégrité, les restrictions d'accès et la suppression contrôlée des journaux.
-- **Action Corrective Requise :** Mettre à jour la configuration du pare-feu pour conserver les journaux pendant 1 an, ou intégrer le pare-feu au SIEM central.
+- **Action Corrective Requise :** Réconcilier la norme de conservation avec l'analyse de risques documentée et les obligations applicables ; appliquer la durée approuvée sur le pare-feu ou la plateforme centralisée ; tester la restitution, la protection de l'intégrité et la suppression autorisée. Le transfert vers un SIEM ne prouve pas, à lui seul, la conservation.
 
 ## Constat 3 : Opportunité d'Amélioration (OFI)
 - **Contrôle :** A.7.4 (Surveillance de la Sécurité Physique)
