@@ -20,12 +20,14 @@ Pour garantir que l'audit est objectif et défendable, nous suivons une approche
 ## 3. L'Approche d'Audit par les Risques
 Nous n'auditerons pas chaque contrôle de l'Annexe A avec la même intensité. Nous concentrerons 80 % de nos efforts d'audit sur les contrôles qui atténuent les 5 principaux risques identifiés dans le registre des risques de l'entreprise (ex: accès non autorisé aux données clients, rançongiciel, erreur de configuration cloud).
 
-## 4. Alignement PASSI (ANSSI)
-Pour les organisations opérant en France, en particulier dans le secteur public ou les infrastructures critiques (OIV/OSE), les audits doivent souvent s'aligner sur le référentiel **PASSI** (Prestataire d'Audit de Sécurité des Systèmes d'Information) émis par l'ANSSI.
+## 4. Relation avec la qualification PASSI de l'ANSSI
 
-Pour aligner cet audit ISO 27001 sur un audit PASSI :
-1. **Qualification :** L'équipe d'audit doit être qualifiée par l'ANSSI (ou travailler sous la supervision d'un prestataire qualifié PASSI).
-2. **Référentiel :** L'audit doit croiser les contrôles de l'Annexe A de l'ISO 27001 avec le "Guide d'hygiène informatique" de l'ANSSI (40 mesures) et les lignes directrices sectorielles spécifiques (ex: pour la santé, la défense ou l'énergie).
-3. **Tests de Vulnérabilité :** Un audit PASSI va au-delà de la revue documentaire. Il exige des tests techniques actifs (tests d'intrusion) suivant la méthodologie de l'ANSSI (PASSI-01, PASSI-02), qui est plus stricte que les audits ISO 27001 standards.
-4. **Rapport :** Le rapport final doit être livré au format spécifique de l'ANSSI, incluant une classification des constats selon la grille de gravité de l'ANSSI.
+PASSI est un dispositif distinct de qualification de l'ANSSI applicable aux prestataires réalisant certains services d'audit de la sécurité des systèmes d'information. Il ne constitue pas une extension obligatoire de tout audit interne ISO 27001 ; un audit du SMSI fondé sur ISO 19011 ne devient pas un audit PASSI par simple référence aux guides de l'ANSSI.
 
+Lorsqu'un client ou un contrat exige une prestation qualifiée PASSI :
+1. Confirmer le domaine de prestation et le périmètre de qualification requis.
+2. Vérifier la qualification ANSSI en cours de validité du prestataire et le rôle autorisé des auditeurs nommés.
+3. Appliquer les exigences PASSI et le périmètre contractuel pertinents à l'évaluation technique.
+4. Distinguer les livrables PASSI, la gestion des preuves et le rapport de l'audit du SMSI ISO 27001.
+
+Dans un audit interne ISO 27001 classique, les guides d'hygiène de l'ANSSI peuvent servir de références complémentaires lorsque cela est pertinent, sans remplacer les critères d'audit définis pour le SMSI.
