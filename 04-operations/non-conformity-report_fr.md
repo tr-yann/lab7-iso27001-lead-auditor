@@ -16,7 +16,7 @@
 
 ## Constat 2 : Non-Conformité Mineure (mNC)
 - **Contrôle :** A.8.15 (Journalisation)
-- **Constat :** Les journaux du pare-feu ne sont conservés que pendant 30 jours, mais la Politique de Contrôle d'Accès stipule que les journaux doivent être conservés pendant 1 an (pour s'aligner sur les exigences DORA).
+- **Constat :** La plateforme pare-feu conserve les journaux consultables pendant 30 jours, alors que la norme interne approuvée de journalisation et de surveillance exige 12 mois pour cette catégorie. Dans ce scénario, l'écart relève de la politique interne ; DORA ne fixe pas une durée universelle d'un an pour tous les journaux TIC.
 - **Preuve :** La capture d'écran de la configuration du pare-feu montre un paramètre de rétention de 30 jours.
 - **Risque :** Incapacité d'enquêter sur des incidents survenus il y a plus de 30 jours, entraînant de potentielles amendes réglementaires.
 - **Action Corrective Requise :** Mettre à jour la configuration du pare-feu pour conserver les journaux pendant 1 an, ou intégrer le pare-feu au SIEM central.
