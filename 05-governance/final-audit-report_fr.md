@@ -21,7 +21,7 @@ Dans l'ensemble, le SMSI est bien structuré. La méthodologie d'évaluation des
 
 ### Non-Conformité Mineure : A.8.15 (Journalisation)
 - **Problème :** Les journaux du pare-feu sont conservés pendant 30 jours au lieu de l'exigence de 1 an stipulée dans la Politique de Contrôle d'Accès.
-- **Risque :** Incapacité d'enquêter sur des incidents historiques ; non-conformité avec DORA.
+- **Risque :** Réduction de la période d'investigation disponible au regard de la norme interne approuvée. Ce constat ne démontre pas, à lui seul, une violation de DORA ; les obligations applicables doivent être évaluées selon le périmètre et les exigences réglementaires pertinentes.
 - **Échéance de Remédiation :** 1er février 2027.
 
 ## 3. Points Forts Identifiés
