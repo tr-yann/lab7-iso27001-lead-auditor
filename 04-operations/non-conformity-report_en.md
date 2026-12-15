@@ -19,7 +19,7 @@
 - **Finding:** The firewall platform retains searchable logs for 30 days, while the organisation's approved Logging and Monitoring Standard requires 12 months for this log category. The retention mismatch is an internal-policy nonconformity in this scenario; DORA does not establish a universal one-year retention period for all ICT logs.
 - **Evidence:** Firewall configuration screenshot shows a 30-day retention setting.
 - **Risk:** Reduced ability to investigate incidents over the organisation's defined look-back period. Assess the actual business, legal, regulatory and forensic need for this log category, including storage integrity, access restrictions and deletion controls.
-- **Corrective Action Required:** Update firewall configuration to retain logs for 1 year, or integrate the firewall with the central SIEM.
+- **Corrective Action Required:** Reconcile the retention standard with the documented risk assessment and applicable obligations; implement approved retention in the firewall or central log platform; test retrieval, integrity protection and authorised deletion. SIEM forwarding alone does not prove retention.
 
 ## Finding 3: Opportunity for Improvement (OFI)
 - **Control:** A.7.4 (Physical Security Monitoring)
