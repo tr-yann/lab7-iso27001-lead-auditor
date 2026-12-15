@@ -14,7 +14,7 @@ To ensure the audit is objective and defensible, we follow a risk-based approach
 1. **Initiation:** Define the scope and criteria.
 2. **Preparation:** Review documentation and create the audit plan.
 3. **Execution:** Conduct interviews, observe processes, and collect evidence.
-4. **Reporting:** Classify findings into Major Non-Conformities (MNC), Minor Non-Conformities (mNC), Opportunities for Improvement (OFI), and Observations.
+4. **Reporting:** Classify findings using the audit programme's documented criteria: major nonconformity, minor nonconformity, opportunity for improvement, or observation. ISO 19011 provides audit guidance; it does not prescribe a universal major/minor grading scale. Each finding must identify the unmet criterion, verifiable evidence, and associated risk.
 5. **Follow-up:** Verify that corrective actions have been implemented and are effective. Retain the action owner, due date, evidence reference and auditor's verification result.
 
 ## 3. The Risk-Based Audit Approach
