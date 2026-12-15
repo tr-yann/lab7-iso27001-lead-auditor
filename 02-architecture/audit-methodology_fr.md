@@ -14,7 +14,7 @@ Pour garantir que l'audit est objectif et défendable, nous suivons une approche
 1. **Initiation :** Définir le périmètre et les critères.
 2. **Préparation :** Examiner la documentation et créer le plan d'audit.
 3. **Exécution :** Mener des entretiens, observer les processus et collecter des preuves.
-4. **Rapport :** Classifier les constats en Non-Conformités Majeures (MNC), Non-Conformités Mineures (mNC), Opportunités d'Amélioration (OFI) et Observations.
+4. **Rapport :** Classifier les constats selon les critères documentés du programme d'audit : non-conformité majeure, non-conformité mineure, opportunité d'amélioration ou observation. ISO 19011 fournit des lignes directrices d'audit ; il ne prescrit pas une échelle universelle majeure/mineure. Chaque constat doit citer le critère non satisfait, les preuves vérifiables et le risque associé.
 5. **Suivi :** Vérifier que les actions correctives ont été mises en œuvre.
 
 ## 3. L'Approche d'Audit par les Risques
