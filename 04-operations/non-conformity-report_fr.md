@@ -3,7 +3,9 @@
 # Registre des Non-Conformités
 
 **Date de l'Audit :** 15-19 décembre 2026
-**Auditeur Principal :** Davy Yann Gbahou
+**Auditeur Principal :** Auditeur principal (simulation)
+
+> Scénario fictif de formation. Les entités, références de preuves et constats sont illustratifs ; il ne s'agit pas d'un rapport d'audit réel.
 
 ## Constat 1 : Non-Conformité Majeure (MNC)
 - **Contrôle :** A.8.2 (Droits d'Accès Privilégiés)
