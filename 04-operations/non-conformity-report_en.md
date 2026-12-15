@@ -10,7 +10,7 @@
 ## Finding 1: Major Non-Conformity (MNC)
 - **Control:** A.8.2 (Privileged Access Rights)
 - **Finding:** Three IT administrators are using their Domain Admin accounts for daily tasks (checking emails, browsing the web) instead of using separate standard accounts.
-- **Evidence:** Active Directory audit logs show Domain Admin accounts logging into public websites and personal email.
+- **Evidence:** Illustrative evidence reference IAM-LOG-014: sampled authentication events show privileged accounts used for interactive web/email sessions. In a real audit, preserve source, timestamp, sample method and integrity; redact user identifiers and personal data in the report.
 - **Risk:** If an admin clicks a phishing link, the entire domain is compromised because the malware inherits Domain Admin privileges.
 - **Corrective Action Required:** Immediately create standard user accounts for the three admins and restrict Domain Admin accounts to server console access only.
 
