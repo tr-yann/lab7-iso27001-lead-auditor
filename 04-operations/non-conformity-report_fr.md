@@ -23,7 +23,7 @@
 
 ## Constat 3 : Opportunité d'Amélioration (OFI)
 - **Contrôle :** A.7.4 (Surveillance de la Sécurité Physique)
-- **Constat :** Les caméras CCTV à l'entrée du datacenter sont fonctionnelles, mais les images ne sont conservées que pendant 7 jours. Les meilleures pratiques de l'industrie suggèrent 30 jours.
+- **Constat :** Le système CCTV conserve les images pendant sept jours. L'audit n'a pas établi d'exigence universelle de 30 jours ; il convient d'évaluer si cette durée est suffisante au regard du modèle de menace du site, du délai de détection des incidents, des règles de confidentialité et du calendrier de conservation documenté.
 - **Preuve :** Entretien avec le Responsable des Installations.
 - **Risque :** Si une intrusion physique se produit, les preuves pourraient être écrasées avant le début de l'enquête.
 - **Action Corrective Requise :** Envisager une mise à niveau du stockage NVR pour permettre une rétention de 30 jours.
