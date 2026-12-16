@@ -21,7 +21,7 @@ Dans l'ensemble, le SMSI est bien structuré. La méthodologie d'évaluation des
 
 ### Non-Conformité Mineure : A.8.15 (Journalisation)
 - **Problème :** Les journaux du pare-feu sont conservés pendant 30 jours au lieu de l'exigence de 1 an stipulée dans la Politique de Contrôle d'Accès.
-- **Risque :** Incapacité d'enquêter sur des incidents historiques ; non-conformité avec DORA.
+- **Risque :** Réduction de la période d'investigation disponible au regard de la norme interne approuvée. Ce constat ne démontre pas, à lui seul, une violation de DORA ; les obligations applicables doivent être évaluées selon le périmètre et les exigences réglementaires pertinentes.
 - **Échéance de Remédiation :** 1er février 2027.
 
 ## 3. Points Forts Identifiés
@@ -30,6 +30,6 @@ Dans l'ensemble, le SMSI est bien structuré. La méthodologie d'évaluation des
 - **Gestion des Actifs :** Le récent nettoyage de 30 comptes dormants montre une approche proactive du contrôle d'accès.
 
 ## 4. Conclusion
-Bien que la MNC soit grave, elle est facilement corrigeable par un changement de procédure. Une fois les actions correctives vérifiées, je recommande de procéder à l'audit de certification externe.
+Le constat majeur exige une correction technique et opérationnelle, et pas uniquement une modification de procédure. L'organisation ne devrait engager l'audit de certification externe qu'après mise en œuvre des actions correctives, analyse des causes, vérification indépendante de leur efficacité et présentation fidèle de l'état du SMSI à l'organisme certificateur.
 
 

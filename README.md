@@ -3,7 +3,7 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-An organization has put in placeed an Information Security Management System (ISMS) and claims to be compliant with ISO 27001:2022. Before the external certification body arrives, the CISO requires a thorough internal audit to identify gaps, non-conformities, and opportunities for improvement.
+An organization has implemented an Information Security Management System (ISMS) and claims to be compliant with ISO 27001:2022. Before the external certification body arrives, the CISO requires a thorough internal audit to identify gaps, non-conformities, and opportunities for improvement.
 
 ## Key Features
 - **Audit Methodology:** A clear methodology based on ISO 19011 (Guidelines for auditing management systems).
@@ -47,10 +47,6 @@ Une organisation a mis en œuvre un Système de Management de la Sécurité de l
 
 </details>
 
+## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
 
-
-
-
-
-
-
+- [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
