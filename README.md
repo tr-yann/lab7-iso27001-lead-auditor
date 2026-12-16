@@ -47,6 +47,6 @@ Une organisation a mis en œuvre un Système de Management de la Sécurité de l
 
 </details>
 
-## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
+## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
