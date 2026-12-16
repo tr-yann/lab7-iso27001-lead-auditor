@@ -4,7 +4,7 @@ Add an audit trail for advanced threat and continuity controls. Define audit sco
 Include samples for privileged access, phishing-resistant MFA, supplier assurance, vulnerability remediation, incident exercises, backup restoration and regulatory reporting. Link each finding to the relevant control objective and risk; distinguish design adequacy from operating effectiveness. Do not claim certification or conformity from a limited lab exercise.
 
 ## Français
-Ajouter une piste d'audit relative aux menaces assistées par IA et aux contrôles de continuité. Définir le périmètre, les critères, l'échantillon, le propriétaire de la preuve, sa date, la méthode de test, le résultat, la justification du constat, la cause racine, l'action corrective et sa vérification.
+Ajouter une piste d'audit relative aux menaces avancées et aux contrôles de continuité. Définir le périmètre, les critères, l'échantillon, le propriétaire de la preuve, sa date, la méthode de test, le résultat, la justification du constat, la cause racine, l'action corrective et sa vérification.
 
 Inclure des échantillons portant sur les accès privilégiés, la MFA résistante à l'hameçonnage, les fournisseurs, la remédiation des vulnérabilités, les exercices de crise, la restauration des sauvegardes et les notifications réglementaires. Distinguer adéquation de conception et efficacité opérationnelle. Un exercice de laboratoire ne démontre ni certification ni conformité globale.
 
