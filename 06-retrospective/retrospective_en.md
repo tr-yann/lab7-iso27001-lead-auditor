@@ -13,4 +13,6 @@
 ## Residual Risks
 - The audit assumes the evidence provided by the IT team is genuine. Auditors must verify the integrity of the logs.
 
+## Evidence and interpretation note
 
+Any nonconformity example in this repository is illustrative unless linked to authenticated, in-scope audit evidence. A simulated log extract cannot establish a real major nonconformity. The audit sampling method should be justified by scope, risk, objectives and evidence; statistical sampling is not automatically required.
