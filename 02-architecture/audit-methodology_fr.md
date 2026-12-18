@@ -1,24 +1,24 @@
-﻿[Read in English](audit-methodology_en.md) | Version Française
+[Read in English](audit-methodology_en.md) | Version Française
 
-# Méthodologie d'Audit (Basée sur l'ISO 19011)
+# Méthodologie d'audit (fondée sur l'ISO 19011)
 
-Pour garantir que l'audit est objectif et défendable, nous suivons une approche basée sur les risques alignée sur l'ISO 19011 (Lignes directrices pour l'audit des systèmes de management).
+Pour garantir un audit objectif et défendable, nous suivons une approche fondée sur les risques et alignée sur l'ISO 19011 (lignes directrices pour l'audit des systèmes de management).
 
-## 1. Les Principes d'Audit
-- **Intégrité :** L'auditeur doit être honnête et éthique.
-- **Présentation impartiale :** Les constats doivent être véridiques et exacts, même s'ils sont négatifs.
-- **Diligence professionnelle :** L'auditeur fait preuve de soin dans l'évaluation des preuves.
-- **Approche fondée sur les preuves :** Les conclusions doivent être basées sur des preuves vérifiables (entretiens, documents, observations).
+## 1. Principes d'audit
+- **Intégrité :** l'auditeur agit avec honnêteté et éthique.
+- **Présentation impartiale :** les constats sont présentés de manière fidèle et exacte, y compris lorsqu'ils sont défavorables.
+- **Diligence professionnelle :** l'auditeur fait preuve de discernement et de soin dans l'évaluation des preuves.
+- **Approche fondée sur les preuves :** les conclusions reposent sur des preuves vérifiables (entretiens, documents, observations).
 
-## 2. Le Cycle de Vie de l'Audit
-1. **Initiation :** Définir le périmètre et les critères.
-2. **Préparation :** Examiner la documentation et créer le plan d'audit.
-3. **Exécution :** Mener des entretiens, observer les processus et collecter des preuves.
-4. **Rapport :** Classifier les constats selon les critères documentés du programme d'audit : non-conformité majeure, non-conformité mineure, opportunité d'amélioration ou observation. ISO 19011 fournit des lignes directrices d'audit ; il ne prescrit pas une échelle universelle majeure/mineure. Chaque constat doit citer le critère non satisfait, les preuves vérifiables et le risque associé.
-5. **Suivi :** Vérifier que les actions correctives ont été mises en œuvre.
+## 2. Cycle de l'audit
+1. **Initiation :** définir le périmètre et les critères.
+2. **Préparation :** examiner la documentation et établir le plan d'audit.
+3. **Réalisation :** mener les entretiens, observer les processus et recueillir les preuves.
+4. **Rapport :** classer les constats selon les critères documentés du programme d'audit : non-conformité majeure, non-conformité mineure, opportunité d'amélioration ou observation. L'ISO 19011 fournit des lignes directrices d'audit ; elle ne prescrit pas d'échelle universelle majeure/mineure. Chaque constat doit préciser le critère non satisfait, les preuves vérifiables et le risque associé.
+5. **Suivi :** vérifier la mise en œuvre et l'efficacité des actions correctives. Consigner le responsable, l'échéance, la référence des preuves et le résultat de la vérification de l'auditeur.
 
-## 3. L'Approche d'Audit par les Risques
-Nous n'auditerons pas chaque contrôle de l'Annexe A avec la même intensité. Nous concentrerons 80 % de nos efforts d'audit sur les contrôles qui atténuent les 5 principaux risques identifiés dans le registre des risques de l'entreprise (ex: accès non autorisé aux données clients, rançongiciel, erreur de configuration cloud).
+## 3. Approche d'audit fondée sur les risques
+Tous les contrôles de l'annexe A ne sont pas audités avec la même intensité. Le programme concentre ses efforts sur les contrôles qui traitent les principaux risques du registre (par exemple, accès non autorisé aux données clients, rançongiciel et mauvaise configuration cloud). La répartition de l'effort doit être justifiée par le périmètre, les risques et les objectifs de l'audit.
 
 ## 4. Relation avec la qualification PASSI de l'ANSSI
 
