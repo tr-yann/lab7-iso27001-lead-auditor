@@ -18,7 +18,7 @@ This methodology uses a risk-based approach aligned with ISO 19011, the guidance
 5. **Follow-up:** Verify that corrective actions have been implemented and are effective. Record the action owner, due date, evidence reference and auditor's verification result.
 
 ## 3. Risk-Based Audit Planning
-Audit effort should reflect the ISMS scope, risk assessment, audit objectives and significance of controls. Prioritise high-risk processes and controls while retaining sufficient coverage to support conclusions about the ISMS as a whole. Do not use a fixed percentage of audit effort without a documented rationale.
+The audit programme should consider the ISMS scope, risk assessment, audit objectives and significance of controls. Not all Annex A controls need to receive the same audit depth. Focus effort on controls that address the principal risks in the risk register, while retaining enough coverage to support conclusions about the ISMS as a whole. Document the rationale for audit sampling and effort; do not use a fixed percentage without justification.
 
 ## 4. Relationship to ANSSI PASSI
 
