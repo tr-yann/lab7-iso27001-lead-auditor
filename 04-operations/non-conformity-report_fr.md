@@ -10,7 +10,7 @@
 ## Constat 1 : Non-Conformité Majeure (MNC)
 - **Contrôle :** A.8.2 (Droits d'Accès Privilégiés)
 - **Constat :** Trois administrateurs IT utilisent leurs comptes Domain Admin pour les tâches quotidiennes (consultation d'emails, navigation web) au lieu d'utiliser des comptes standard séparés.
-- **Preuve :** Les journaux d'audit Active Directory montrent les comptes Domain Admin se connectant à des sites web publics et à des emails personnels.
+- **Preuve :** référence de preuve illustrative IAM-LOG-014 : un échantillon d'événements d'authentification simulés montre l'utilisation de comptes privilégiés pour des sessions interactives de navigation web et de messagerie. Dans un audit réel, préserver la source, l'horodatage, la méthode d'échantillonnage et l'intégrité ; expurger les identifiants utilisateurs et données personnelles du rapport.
 - **Risque :** Si un admin clique sur un lien de phishing, tout le domaine est compromis car le malware hérite des privilèges Domain Admin.
 - **Action Corrective Requise :** Fournir des comptes nominatifs distincts, standard et privilégiés ; interdire l'usage des sessions privilégiées pour la messagerie et la navigation courantes ; mettre en place une élévation temporaire lorsque cela est possible ; limiter les accès privilégiés à des postes d'administration durcis et approuvés ; réexaminer les appartenances aux groupes et surveiller les activités privilégiées. Vérifier l'efficacité par un nouvel échantillonnage.
 
