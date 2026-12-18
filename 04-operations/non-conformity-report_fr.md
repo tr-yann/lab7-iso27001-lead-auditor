@@ -11,7 +11,7 @@
 - **Contrôle :** A.8.2 (Droits d'Accès Privilégiés)
 - **Constat :** Trois administrateurs IT utilisent leurs comptes Domain Admin pour les tâches quotidiennes (consultation d'emails, navigation web) au lieu d'utiliser des comptes standard séparés.
 - **Preuve :** référence de preuve illustrative IAM-LOG-014 : un échantillon d'événements d'authentification simulés montre l'utilisation de comptes privilégiés pour des sessions interactives de navigation web et de messagerie. Dans un audit réel, préserver la source, l'horodatage, la méthode d'échantillonnage et l'intégrité ; expurger les identifiants utilisateurs et données personnelles du rapport.
-- **Risque :** Si un admin clique sur un lien de phishing, tout le domaine est compromis car le malware hérite des privilèges Domain Admin.
+- **Risque :** si un compte privilégié est compromis pendant une activité courante, l'attaquant peut hériter de ses permissions élevées et obtenir un accès étendu au domaine. L'impact dépend des privilèges effectifs du compte et des contrôles en place.
 - **Action Corrective Requise :** Fournir des comptes nominatifs distincts, standard et privilégiés ; interdire l'usage des sessions privilégiées pour la messagerie et la navigation courantes ; mettre en place une élévation temporaire lorsque cela est possible ; limiter les accès privilégiés à des postes d'administration durcis et approuvés ; réexaminer les appartenances aux groupes et surveiller les activités privilégiées. Vérifier l'efficacité par un nouvel échantillonnage.
 
 ## Constat 2 : Non-Conformité Mineure (mNC)
