@@ -13,4 +13,6 @@
 ## Risques Résiduels
 - L'audit suppose que les preuves fournies par l'équipe IT sont authentiques. Les auditeurs doivent vérifier l'intégrité des logs.
 
+## Note sur les preuves et l'interprétation
 
+Tout exemple de non-conformité dans ce dépôt est illustratif, sauf s'il est relié à des preuves d'audit authentifiées et relevant du périmètre. Un extrait de journal simulé ne permet pas d'établir une non-conformité majeure réelle. La méthode d'échantillonnage doit être justifiée par le périmètre, les risques, les objectifs et les preuves ; l'échantillonnage statistique n'est pas automatiquement obligatoire.
