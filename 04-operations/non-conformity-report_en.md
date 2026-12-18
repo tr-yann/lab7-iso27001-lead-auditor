@@ -23,7 +23,7 @@
 
 ## Finding 3: Opportunity for Improvement (OFI)
 - **Control:** A.7.4 (Physical Security Monitoring)
-- **Finding:** The CCTV cameras at the datacenter entrance are functional, but the footage is only kept for 7 days. Industry best practice suggests 30 days.
+- **Risk:** If a privileged account is compromised during routine activity, the attacker may inherit its elevated permissions and gain broad access to the domain. The outcome depends on the account's actual privileges and available controls.
 - **Evidence:** Interview with the Facilities Manager.
 - **Risk:** If a physical breach occurs, the evidence might be overwritten before the investigation begins.
 - **Corrective Action Required:** Consider upgrading the NVR storage to allow for 30-day retention.
