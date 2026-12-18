@@ -1,5 +1,9 @@
 ﻿# Lab 7: ISO 27001 Lead Auditor Simulation
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -26,6 +30,7 @@ An organization has implemented an Information Security Management System (ISMS)
 
 <br>
 
+<a id="french-version"></a>
 # Lab 7 : Simulation d'Audit ISO 27001 Lead Auditor
 
 ## Le Problème Métier
