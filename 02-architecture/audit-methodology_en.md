@@ -1,24 +1,24 @@
-﻿[Lire en Français](audit-methodology_fr.md) | English Version
+[Lire en Français](audit-methodology_fr.md) | English Version
 
 # Audit Methodology (Based on ISO 19011)
 
-To ensure the audit is objective and defensible, we follow a risk-based approach aligned with ISO 19011 (Guidelines for auditing management systems).
+This methodology uses a risk-based approach aligned with ISO 19011, the guidance standard for auditing management systems.
 
-## 1. The Audit Principles
-- **Integrity:** The auditor must be honest and ethical.
-- **Fair Presentation:** Findings must be truthful and accurate, even if they are negative.
-- **Due Professional Care:** The auditor exercises care in assessing evidence.
-- **Evidence-Based Approach:** Conclusions must be based on verifiable evidence (interviews, documents, observations).
+## 1. Audit Principles
+- **Integrity:** The auditor acts honestly and ethically.
+- **Fair Presentation:** Findings are reported truthfully and accurately, including adverse results.
+- **Due Professional Care:** The auditor applies sound judgement and care when evaluating evidence.
+- **Evidence-Based Approach:** Conclusions rely on verifiable evidence such as interviews, documents and observations.
 
-## 2. The Audit Lifecycle
-1. **Initiation:** Define the scope and criteria.
-2. **Preparation:** Review documentation and create the audit plan.
-3. **Execution:** Conduct interviews, observe processes, and collect evidence.
-4. **Reporting:** Classify findings using the audit programme's documented criteria: major nonconformity, minor nonconformity, opportunity for improvement, or observation. ISO 19011 provides audit guidance; it does not prescribe a universal major/minor grading scale. Each finding must identify the unmet criterion, verifiable evidence, and associated risk.
-5. **Follow-up:** Verify that corrective actions have been implemented and are effective. Retain the action owner, due date, evidence reference and auditor's verification result.
+## 2. Audit Lifecycle
+1. **Initiation:** Define the audit scope, objectives and criteria.
+2. **Preparation:** Review relevant documentation and prepare the audit plan.
+3. **Execution:** Conduct interviews, observe processes and collect evidence.
+4. **Reporting:** Classify findings using the audit programme's documented criteria: major nonconformity, minor nonconformity, opportunity for improvement or observation. ISO 19011 provides audit guidance; it does not prescribe a universal major/minor grading scale. Each finding should identify the unmet criterion, objective evidence and associated risk.
+5. **Follow-up:** Verify that corrective actions have been implemented and are effective. Record the action owner, due date, evidence reference and auditor's verification result.
 
-## 3. The Risk-Based Audit Approach
-We will not audit every single Annex A control with the same intensity. We will focus 80% of our audit effort on the controls that mitigate the top 5 risks identified in the company's risk register (e.g., unauthorized access to client data, ransomware, cloud misconfiguration).
+## 3. Risk-Based Audit Planning
+Audit effort should reflect the ISMS scope, risk assessment, audit objectives and significance of controls. Prioritise high-risk processes and controls while retaining sufficient coverage to support conclusions about the ISMS as a whole. Do not use a fixed percentage of audit effort without a documented rationale.
 
 ## 4. Relationship to ANSSI PASSI
 
