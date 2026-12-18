@@ -1,35 +1,35 @@
-﻿[Lire en Français](final-audit-report_fr.md) | English Version
+[Lire en Français](final-audit-report_fr.md) | English Version
 
-# ISO 27001 Internal Audit: Final Report
+# ISO 27001 Internal Audit: Illustrative Final Report
 
-**To:** CISO and Executive Management
-**From:** Lead Auditor
-**Date:** December 19, 2026
-**Subject:** Pre-Certification Internal Audit Findings
+**To:** CISO and Executive Management  
+**From:** Lead Auditor (case-study role)  
+**Date:** 18 December 2026  
+**Subject:** Illustrative Pre-Certification Internal Audit Findings
+
+> **Case-study notice:** This is a fictional portfolio exercise. No real organisation was audited, no evidence was collected from an actual client, and the findings below are illustrative.
 
 ## 1. Executive Summary
-An internal audit of the Information Security Management System (ISMS) was conducted from December 15 to 19, 2026. The audit covered the Paris and London sites. The objective was to assess readiness for the upcoming external ISO 27001:2022 certification audit.
+The simulated internal audit covers a fictional Information Security Management System (ISMS) across Paris and London. Its purpose is to demonstrate how an internal audit can assess readiness for an ISO/IEC 27001:2022 certification audit.
 
-Overall, the ISMS is well-structured. The risk assessment methodology (EBIOS RM) is strong, and management commitment is evident. However, **one Major Non-Conformity (MNC)** and **one Minor Non-Conformity (mNC)** were identified. These must be resolved before the external audit.
+The scenario assumes that the ISMS has a documented risk assessment and management commitment. It presents **one illustrative major nonconformity** and **one illustrative minor nonconformity**. Their grading depends on the organisation's documented audit criteria and the significance of the evidence; ISO 19011 does not prescribe a universal major/minor grading scale.
 
-## 2. Findings Summary
+## 2. Illustrative Findings
 
-### Major Non-Conformity: A.8.2 (Privileged Access Rights)
-- **Issue:** Domain Admin accounts are used for daily tasks (browsing, email) by IT administrators.
-- **Risk:** High risk of total domain compromise via phishing.
-- **Deadline for Remediation:** January 15, 2027. 
+### Major Nonconformity: A.8.2 (Privileged Access Rights)
+- **Issue:** Domain Administrator accounts are used for routine activities such as browsing and email.
+- **Risk:** A compromised daily-use privileged account could enable broad domain compromise.
+- **Proposed remediation date:** 15 January 2027.
 
-### Minor Non-Conformity: A.8.15 (Logging)
-- **Issue:** Firewall logs are retained for 30 days instead of the 1-year requirement stated in the Access Control Policy.
-- **Risk:** Reduced forensic look-back against the organisation's own approved retention standard. This finding is not, by itself, evidence of a DORA breach; applicability and retention expectations must be assessed against the relevant legal and regulatory requirements.
-- **Deadline for Remediation:** February 1, 2027.
+### Minor Nonconformity: A.8.15 (Logging)
+- **Issue:** Firewall logs are retained for 30 days, while the organisation's own approved logging standard specifies one year.
+- **Risk:** The available forensic look-back is shorter than the organisation's documented requirement. This finding does not, by itself, establish a DORA breach; applicable retention obligations must be assessed separately.
+- **Proposed remediation date:** 1 February 2027.
 
-## 3. Strengths Identified
-- **Risk Management:** The EBIOS RM methodology is well understood by the technical teams.
-- **Incident Response:** The tabletop exercise conducted in November 2026 showed high maturity and readiness.
-- **Asset Management:** The recent clean-up of 30 dormant accounts shows a proactive approach to access control.
+## 3. Illustrative Strengths
+- **Risk Management:** The scenario assumes that technical teams understand the EBIOS RM approach.
+- **Incident Response:** A tabletop exercise is included as evidence to be assessed, not as independently verified proof of maturity.
+- **Asset Management:** The scenario includes a review of dormant accounts as an access-governance activity.
 
 ## 4. Conclusion
-The major finding requires a technical and operational correction, not merely a procedural change. The organisation should proceed to external certification only after corrective actions have been implemented, root causes assessed, effectiveness independently verified, and the certification body has been given an accurate account of the ISMS status.
-
-
+The organisation should not treat this sample report as evidence of certification readiness. In a real audit, management would assign action owners and due dates, investigate root causes, implement corrective actions and retain objective evidence. The auditor would then verify effectiveness before closure. The certification body makes its own independent certification decision.
