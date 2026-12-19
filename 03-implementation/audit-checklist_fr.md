@@ -1,32 +1,46 @@
 ﻿[Read in English](audit-checklist_en.md) | Version Française
 
-# Checklist d'Audit ISO 27001:2022
+# Checklist d'audit ISO 27001:2022
 
-**Instructions pour l'Auditeur :** Pour chaque contrôle, demandez au propriétaire du processus des preuves. N'acceptez pas les assurances verbales sans documentation.
+**Instructions à l'auditeur :** utiliser cette checklist comme point de départ, et non comme une liste fixe de preuves obligatoires. Déterminer les critères, le périmètre, l'échantillonnage et la profondeur de l'audit en fonction du programme d'audit, des risques, de la maturité des processus et des preuves disponibles. Corroborer les entretiens par des documents ou observations lorsque cela est pertinent. Protéger les données personnelles et confidentielles.
 
-## Clause 6 : Planification (Gestion des Risques)
-- [ ] **6.1.2 Évaluation des Risques :** L'organisation a-t-elle défini une méthodologie d'évaluation des risques ? (Vérifier : Document de méthodologie EBIOS RM).
-- [ ] **6.1.3 Traitement des Risques :** Y a-t-il une Déclaration d'Applicabilité (SoA) ? Justifie-t-elle pourquoi certains contrôles ont été exclus ? (Vérifier : Document SoA).
-- [ ] **Preuve requise :** Registre des risques approuvé par la direction au cours des 12 derniers mois.
+## Clause 6 : Planification (gestion des risques)
 
-## A.5.15 : Contrôle d'Accès
-- [ ] **Politique :** Y a-t-il une politique de contrôle d'accès approuvée ?
-- [ ] **Moindre Privilège :** Les droits d'accès des utilisateurs sont-ils revus périodiquement ? (Vérifier : Dernier rapport de revue d'accès trimestrielle).
-- [ ] **Preuve requise :** Export Active Directory montrant les utilisateurs et leurs groupes assignés.
-- **Test :** Demandez au Directeur RH si un employé récemment parti a toujours accès. (Simulé).
+- [ ] **6.1.2 Évaluation des risques :** l'organisation a-t-elle défini et appliqué un processus d'évaluation des risques comprenant des critères d'acceptation et des résultats reproductibles ?
+- [ ] **6.1.3 Traitement des risques :** l'organisation a-t-elle sélectionné les options de traitement, déterminé les mesures nécessaires, établi une Déclaration d'applicabilité (SoA) et élaboré un plan de traitement des risques ?
+- [ ] **Exemples de preuves :** méthodologie et critères approuvés, registre des risques à jour, décisions des propriétaires de risques, actions de traitement, SoA et justifications documentées de l'inclusion ou de l'exclusion de mesures.
+- **Note d'audit :** l'ISO/IEC 27001 n'impose ni EBIOS RM ni un cycle universel d'approbation de 12 mois. Évaluer si la méthode et la fréquence de revue retenues sont adaptées, appliquées et étayées par des enregistrements.
 
-## A.8.2 : Droits d'Accès Privilégiés
-- [ ] **Restriction :** L'utilisation des privilèges administratifs est-elle restreinte et contrôlée ?
-- [ ] **Ségrégation :** Les comptes admin sont-ils séparés des comptes utilisateurs standard pour les tâches quotidiennes ?
-- [ ] **Preuve requise :** Liste de tous les Domain Admins et la justification de chacun.
+## A.5.15 : Contrôle d'accès
+
+- [ ] **Politique et responsabilités :** le contrôle d'accès repose-t-il sur des règles approuvées, des responsabilités attribuées et des circuits d'approbation définis ?
+- [ ] **Moindre privilège :** les droits sont-ils accordés, modifiés, revus et retirés selon les besoins métier et les risques ?
+- [ ] **Exemples de preuves :** demandes et approbations d'accès, comptes rendus de revues périodiques, définitions de rôles/groupes, échantillons des processus d'arrivée-mobilité-départ et preuves de révocation.
+- **Exemple d'échantillonnage :** sélectionner un départ récent ou un changement de fonction et retracer la demande, l'approbation, la suppression des droits et les preuves système correspondantes. Un entretien avec les RH peut aider à identifier l'échantillon, mais ne constitue pas à lui seul une preuve suffisante.
+- **Note d'audit :** une revue trimestrielle et un export Active Directory sont des sources de preuve possibles, et non des exigences universelles. Utiliser les sources d'identité faisant autorité dans l'environnement audité et évaluer si la périodicité des revues est fondée sur les risques.
+
+## A.8.2 : Droits d'accès privilégiés
+
+- [ ] **Restriction :** les droits privilégiés sont-ils autorisés, limités, surveillés et revus ?
+- [ ] **Séparation des usages :** les activités administratives sont-elles suffisamment séparées des activités utilisateur courantes, compte tenu du système et du modèle de menace ?
+- [ ] **Exemples de preuves :** inventaire des rôles privilégiés, responsables nommés, justifications, approbations, contrôles d'authentification, journaux d'activité et comptes rendus de revue.
+- **Note d'audit :** ne pas supposer qu'un nombre fixe d'administrateurs ou une architecture de comptes particulière est obligatoire. Évaluer la conception documentée du contrôle et les preuves de son fonctionnement.
 
 ## A.8.15 : Journalisation
-- [ ] **Journaux d'Événements :** Les journaux d'événements sont-ils produits et conservés ? (Vérifier : Tableau de bord SIEM).
-- [ ] **Protection :** Les journaux sont-ils protégés contre les altérations ? (Vérifier : Les journaux sont-ils envoyés vers un stockage immuable ou un système de gestion des logs séparé ?).
-- [ ] **Preuve requise :** Capture d'écran de la configuration du système de journalisation (ex: Wazuh/ELK).
 
-## A.8.8 : Gestion des Vulnérabilités Techniques
-- [ ] **Patching Rapide :** Y a-t-il un processus pour identifier et corriger les vulnérabilités en temps voulu ? (Vérifier : Politique de gestion des vulnérabilités).
-- [ ] **Preuve requise :** Un rapport de scan de vulnérabilités récent (ex: Nessus) et les tickets de remédiation créés à partir de celui-ci.
+- [ ] **Couverture des événements :** les événements pertinents sont-ils identifiés, générés, conservés et examinés selon les besoins métier, de sécurité et les exigences légales ?
+- [ ] **Protection et accès :** les journaux sont-ils protégés contre les accès non autorisés, l'altération, la perte et la suppression prématurée ?
+- [ ] **Exemples de preuves :** politique de journalisation, configuration système, paramètres de conservation, permissions d'accès, comptes rendus de surveillance, investigations d'alertes et tests de restauration ou d'intégrité lorsque cela est pertinent.
+- **Note d'audit :** le stockage immuable est une mesure de protection possible, et non une mise en œuvre universellement imposée. Évaluer si les contrôles retenus assurent une protection et une traçabilité adaptées.
 
+## A.8.8 : Gestion des vulnérabilités techniques
+
+- [ ] **Identification et évaluation :** les vulnérabilités techniques sont-elles identifiées, évaluées au regard de l'exposition et de l'impact métier, priorisées et attribuées ?
+- [ ] **Traitement et vérification :** les corrections, mesures d'atténuation, dérogations et risques en retard sont-ils suivis jusqu'à leur clôture et vérifiés de manière indépendante lorsque cela est pertinent ?
+- [ ] **Exemples de preuves :** inventaire des actifs, rapports de vulnérabilités, priorisation fondée sur les risques, tickets de remédiation, approbations de dérogation et preuves de contre-vérification.
+- **Note d'audit :** Nessus est un exemple d'outil de scan, et non une exigence. Un rapport de scan ne démontre pas à lui seul l'efficacité de la gestion des vulnérabilités.
+
+## Consignation des résultats d'audit
+
+Pour chaque échantillon, consigner le critère, la référence de la preuve, la justification de l'échantillonnage, le résultat, les limites et les suites nécessaires. Distinguer une lacune de conception du contrôle, une lacune de mise en œuvre et une défaillance de son efficacité opérationnelle. Ne relever une non-conformité que si les preuves d'audit démontrent un écart à une exigence applicable ; consigner séparément les observations et pistes d'amélioration.
 
