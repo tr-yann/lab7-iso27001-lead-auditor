@@ -21,3 +21,6 @@ Une entité financière de taille moyenne cherche à obtenir la certification IS
 3. **Actionnable :** Le rapport final doit donner au CISO une feuille de route claire pour corriger les problèmes avant l'arrivée des auditeurs externes.
 
 
+
+
+Il s'agit d'une simulation d'audit fictive. Elle ne représente ni une organisation réelle, ni une mission d'audit effective, ni des preuves d'audit collectées, ni une décision de certification ou une opinion d'assurance.
