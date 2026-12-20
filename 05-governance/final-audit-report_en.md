@@ -4,7 +4,7 @@
 
 **To:** CISO and Executive Management  
 **From:** Lead Auditor (case-study role)  
-**Date:** 18 December 2026  
+**Illustrative report date:** 20 December 2026  
 **Subject:** Illustrative Pre-Certification Internal Audit Findings
 
 > **Case-study notice:** This is a fictional portfolio exercise. No real organisation was audited, no evidence was collected from an actual client, and the findings below are illustrative.
