@@ -2,7 +2,7 @@
 
 # Non-Conformity Register
 
-**Audit Date:** December 15-19, 2026
+**Illustrative audit period:** Five audit days; actual dates to be agreed with the auditee and recorded in the approved audit programme.
 **Lead Auditor:** Lead Auditor (simulation)
 
 > Fictional training scenario. All entities, evidence references and findings are illustrative; this is not a real audit report.
@@ -23,9 +23,9 @@
 
 ## Finding 3: Opportunity for Improvement (OFI)
 - **Control:** A.7.4 (Physical Security Monitoring)
-- **Risk:** If a privileged account is compromised during routine activity, the attacker may inherit its elevated permissions and gain broad access to the domain. The outcome depends on the account's actual privileges and available controls.
+- **Finding:** The CCTV system retains footage for seven days. The audit has not established a universal 30-day requirement; assess whether this period is sufficient against the site's threat model, incident-detection latency, privacy rules and documented retention schedule.
 - **Evidence:** Interview with the Facilities Manager.
-- **Risk:** If a physical breach occurs, the evidence might be overwritten before the investigation begins.
+- **Risk:** If a physical intrusion occurs, relevant footage may be overwritten before an investigation begins.
 - **Corrective Action Required:** Consider upgrading the NVR storage to allow for 30-day retention.
 
 
