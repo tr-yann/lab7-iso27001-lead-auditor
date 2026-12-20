@@ -4,7 +4,7 @@
 
 **À :** RSSI et direction générale  
 **De :** Auditeur principal (rôle dans le cas d'étude)  
-**Date :** 18 décembre 2026  
+**Date illustrative du rapport :** 20 décembre 2026  
 **Objet :** Constats illustratifs d'un audit interne de pré-certification
 
 > **Avis relatif au cas d'étude :** il s'agit d'un exercice fictif de portfolio. Aucune organisation réelle n'a été auditée, aucune preuve n'a été recueillie auprès d'un client réel et les constats ci-dessous sont illustratifs.
