@@ -2,6 +2,8 @@
 
 # Plan d'Audit Interne ISO 27001
 
+> **Modèle illustratif :** ce plan ne constitue pas la preuve d'une mission d'audit réelle, de travaux d'audit réalisés ni de preuves collectées auprès d'un client.
+
 **Calendrier illustratif :** cinq jours d'audit ; les dates réelles sont à convenir avec l'audité et à consigner dans le programme d'audit approuvé.
 **Équipe d'Audit :** Auditeur Principal, Auditeur Technique
 **Audité :** Direction et Propriétaires de Processus
