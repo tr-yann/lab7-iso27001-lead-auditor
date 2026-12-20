@@ -21,3 +21,6 @@ A mid-sized financial entity is seeking ISO 27001:2022 certification to satisfy 
 3. **Actionable:** The final report must give the CISO a clear roadmap to fix issues before the external auditors arrive.
 
 
+
+
+This is a fictional audit simulation. It does not represent an actual organisation, audit engagement, collected audit evidence, certification decision or assurance opinion.

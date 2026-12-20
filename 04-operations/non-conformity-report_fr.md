@@ -2,7 +2,7 @@
 
 # Registre des Non-Conformités
 
-**Date de l'Audit :** 15-19 décembre 2026
+**Période d'audit illustrative :** cinq jours d'audit ; les dates réelles sont à convenir avec l'audité et à consigner dans le programme d'audit approuvé.
 **Auditeur Principal :** Auditeur principal (simulation)
 
 > Scénario fictif de formation. Les entités, références de preuves et constats sont illustratifs ; il ne s'agit pas d'un rapport d'audit réel.
@@ -26,6 +26,6 @@
 - **Constat :** Le système CCTV conserve les images pendant sept jours. L'audit n'a pas établi d'exigence universelle de 30 jours ; il convient d'évaluer si cette durée est suffisante au regard du modèle de menace du site, du délai de détection des incidents, des règles de confidentialité et du calendrier de conservation documenté.
 - **Preuve :** Entretien avec le Responsable des Installations.
 - **Risque :** Si une intrusion physique se produit, les preuves pourraient être écrasées avant le début de l'enquête.
-- **Action Corrective Requise :** Envisager une mise à niveau du stockage NVR pour permettre une rétention de 30 jours.
+- **Action Corrective Requise :** Déterminer et documenter une durée de conservation proportionnée au regard du modèle de menace du site, des délais de détection et d'enquête, des exigences applicables en matière de protection des données et du calendrier de conservation approuvé. Adapter la capacité du NVR uniquement si l'évaluation documentée le justifie.
 
 
