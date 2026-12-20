@@ -26,6 +26,6 @@
 - **Finding:** The CCTV system retains footage for seven days. The audit has not established a universal 30-day requirement; assess whether this period is sufficient against the site's threat model, incident-detection latency, privacy rules and documented retention schedule.
 - **Evidence:** Interview with the Facilities Manager.
 - **Risk:** If a physical intrusion occurs, relevant footage may be overwritten before an investigation begins.
-- **Corrective Action Required:** Consider upgrading the NVR storage to allow for 30-day retention.
+- **Corrective Action Required:** Determine and document a proportionate retention period based on the site's threat model, incident-detection and investigation timelines, applicable privacy and legal requirements, and approved retention schedule. Adjust NVR capacity only where the documented assessment justifies it.
 
 
