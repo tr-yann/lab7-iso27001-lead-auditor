@@ -2,6 +2,8 @@
 
 # ISO 27001 Internal Audit Plan
 
+> **Illustrative template:** This plan does not evidence a real audit engagement, completed audit work or collected client evidence.
+
 **Illustrative schedule:** Five audit days; actual dates to be agreed with the auditee and recorded in the approved audit programme.
 **Audit Team:** Lead Auditor, Technical Auditor
 **Auditee:** Management and Process Owners
