@@ -2,7 +2,7 @@
 
 # Registre des Non-Conformités
 
-**Date de l'Audit :** 15-19 décembre 2026
+**Période d'audit illustrative :** cinq jours d'audit ; les dates réelles sont à convenir avec l'audité et à consigner dans le programme d'audit approuvé.
 **Auditeur Principal :** Auditeur principal (simulation)
 
 > Scénario fictif de formation. Les entités, références de preuves et constats sont illustratifs ; il ne s'agit pas d'un rapport d'audit réel.
