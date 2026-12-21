@@ -13,7 +13,7 @@ An organization has implemented an Information Security Management System (ISMS)
 - **Audit Methodology:** A clear methodology based on ISO 19011 (Guidelines for auditing management systems).
 - **Audit Plan:** A structured schedule of interviews, document reviews, and technical checks.
 - **Audit Checklist:** A detailed checklist mapped to ISO 27001:2022 Annex A controls.
-- **Non-Conformity Report:** Real-world examples of major and minor non-conformities.
+- **Non-conformity report:** Illustrative examples of major and minor findings for audit-training purposes; they are not findings from a real organisation.
 - **Final Audit Report:** An executive summary for the Board, detailing findings and remediation requirements.
 
 ## Repository Structure

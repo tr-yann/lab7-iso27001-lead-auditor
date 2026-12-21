@@ -4,7 +4,7 @@
 
 ## What Worked Well
 - **Risk-Based Auditing:** Focusing the audit plan on the top 5 risks from the register ensured we didn't waste time auditing low-risk areas. 
-- **Evidence-Based Findings:** The Major Non-Conformity (A.8.2) was undeniable because we brought Active Directory logs showing Domain Admins logging into public websites.
+- **Evidence-based findings:** The simulated A.8.2 scenario illustrates how privileged-account activity might be examined. The log extract is fictional training evidence and cannot establish an actual major nonconformity without authenticated, in-scope evidence and a properly evaluated audit criterion.
 
 ## What I Would Do Differently
 - **Interviews:** In a real audit, I would spend more time interviewing HR and Facilities. I focused heavily on IT in this simulation.

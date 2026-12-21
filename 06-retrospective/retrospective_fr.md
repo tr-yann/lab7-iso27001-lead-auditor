@@ -4,7 +4,7 @@
 
 ## Ce qui a bien fonctionné
 - **Audit Basé sur les Risques :** Concentrer le plan d'audit sur les 5 principaux risques du registre a permis de ne pas perdre de temps sur des zones à faible risque. 
-- **Constats Fondés sur des Preuves :** La Non-Conformité Majeure (A.8.2) était indéniable car nous avons apporté des logs Active Directory montrant les Domain Admins se connectant à des sites web publics.
+- **Constats fondés sur des preuves :** Le scénario A.8.2 simulé illustre l’examen possible de l’activité des comptes privilégiés. L’extrait de journal est une preuve pédagogique fictive et ne permet pas d’établir une non-conformité majeure réelle sans éléments authentifiés relevant du périmètre et une évaluation appropriée du critère d’audit.
 
 ## Ce que je ferais différemment
 - **Entretiens :** Lors d'un véritable audit, je passerais plus de temps à interroger les RH et les Services Généraux. Je me suis concentré sur l'IT dans cette simulation.
