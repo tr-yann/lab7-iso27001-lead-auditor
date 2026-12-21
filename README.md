@@ -7,7 +7,7 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-An organization has implemented an Information Security Management System (ISMS) and claims to be compliant with ISO 27001:2022. Before the external certification body arrives, the CISO requires a thorough internal audit to identify gaps, non-conformities, and opportunities for improvement.
+This fictional audit-training scenario assumes an organisation has implemented an Information Security Management System (ISMS) and claims conformity with ISO/IEC 27001:2022. Before an external certification audit, the exercise develops an internal audit approach to identify potential gaps, nonconformities and opportunities for improvement. The examples are not findings from a real organisation.
 
 ## Key Features
 - **Audit Methodology:** A clear methodology based on ISO 19011 (Guidelines for auditing management systems).
@@ -34,7 +34,7 @@ An organization has implemented an Information Security Management System (ISMS)
 # Lab 7 : Simulation d'Audit ISO 27001 Lead Auditor
 
 ## Le Problème Métier
-Une organisation a mis en œuvre un Système de Management de la Sécurité de l'Information (SMSI) et affirme être conforme à l'ISO 27001:2022. Avant l'arrivée de l'organisme de certification externe, le CISO exige un audit interne approfondi pour identifier les lacunes, les non-conformités et les axes d'amélioration.
+Ce scénario fictif de formation à l’audit suppose qu’une organisation a mis en œuvre un système de management de la sécurité de l’information (SMSI) et revendique sa conformité à l’ISO/IEC 27001:2022. Avant un audit de certification externe, l’exercice élabore une démarche d’audit interne visant à identifier les lacunes potentielles, les non-conformités et les axes d’amélioration. Les exemples ne constituent pas des constats issus d’une organisation réelle.
 
 ## Fonctionnalités Clés
 - **Méthodologie d'Audit :** Une méthodologie claire basée sur l'ISO 19011 (Lignes directrices pour l'audit des systèmes de management).
