@@ -36,7 +36,7 @@ Toutes les modifications notables de ce laboratoire sont documentees ici.
 ## [Unreleased] - Risk-based audit assurance extension
 - Added deterministic audit-universe scoring with explicit control-effectiveness direction and separate assurance freshness.
 - Added sequential audit lifecycle gates, finding dispositions and formal risk-acceptance validation.
-- Added strict versioned JSON import/export and a hash-linked change-history demonstration with explicit trust limitations.
+- Added strict versioned JSON and spreadsheet-hardened CSV import/export, deterministic print-ready Markdown report generation, and a hash-linked change-history demonstration with explicit trust limitations.
 - Added bilingual reference-model documentation and automated tests.
 
 <details>
