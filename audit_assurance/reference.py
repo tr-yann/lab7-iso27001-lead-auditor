@@ -340,9 +340,9 @@ def _report_text(value: Any) -> str:
     import html
 
     escaped = html.escape(str(value), quote=True)
-    for character in ("\\", "`", "*", "_", "[", "]", "|"):
+    for character in ("\\", "\`", "*", "_", "[", "]", "|"):
         escaped = escaped.replace(character, "\\" + character)
-    return escaped.replace("\\r", "").replace("\\n", " ")
+    return escaped.replace("\r", "").replace("\n", " ")
 
 
 def render_audit_report(report: dict[str, Any]) -> str:
