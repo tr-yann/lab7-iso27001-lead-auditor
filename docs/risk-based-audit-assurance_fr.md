@@ -48,3 +48,10 @@ Les tests couvrent le sens des scores, la fraîcheur de l'assurance, les jalons 
 ## Articulation avec le portfolio
 
 Utilisez le Lab 1 pour l'applicabilité DORA/NIS2, le Lab 8 pour la gestion des vulnérabilités, le Lab 11 pour le contexte OT/ICS et le Lab 14 pour la gouvernance informatique d'entreprise. Le Lab 7 reste centré sur la méthodologie d'audit, les preuves, les tests, les constats, l'assurance et le suivi.
+
+
+## Sortie CSV et rapport prêt à imprimer
+
+L'adaptateur CSV de la bibliothèque standard vérifie l'en-tête exact et les types des lignes. Les exports destinés aux tableurs préfixent par une apostrophe les valeurs textuelles commençant par (=, +, - ou @), afin de réduire le risque d'injection de formules. L'import retire ce préfixe spécifique ; le format JSON reste donc préférable lorsqu'une conservation exacte de ces caractères initiaux est nécessaire. Le CSV ne constitue pas un référentiel de preuves.
+
+`render_audit_report` génère un rapport Markdown déterministe contenant le périmètre, la justification du risque, les procédures, les références de preuves, les constats, les recommandations de l'auditeur, les réponses de la direction, l'opinion, la conclusion et les limites. Les caractères sensibles au balisage sont échappés. Relisez le rapport avant toute diffusion externe et vérifiez que les références de preuves renvoient à des enregistrements autorisés.
