@@ -60,3 +60,18 @@ Ce scénario fictif de formation à l’audit suppose qu’une organisation a mi
 
 - [Risk and control matrix and audit sampling guide (EN)](03-implementation/risk-control-matrix-and-sampling_en.md)
 - [Matrice des risques et contrôles et guide d'échantillonnage (FR)](03-implementation/risk-control-matrix-and-sampling_fr.md)
+
+## Risk-based audit and assurance reference model
+
+- [Risk-based audit and assurance reference model (EN)](docs/risk-based-audit-assurance_en.md)
+- [Modèle de référence pour l'audit et l'assurance fondés sur les risques (FR)](docs/risk-based-audit-assurance_fr.md)
+- `audit_assurance/`: deterministic risk scoring, lifecycle gates, strict JSON import/export and hash-linked event demonstration.
+- `tests/test_audit_assurance.py`: automated tests for the reference model.
+
+The reference model is educational and uses synthetic data only. It is not a production audit-management platform, a tamper-proof evidence repository, a certification tool or proof of regulatory compliance.
+
+### Run the reference-model tests
+
+```bash
+python -m pytest -q
+```
