@@ -48,3 +48,10 @@ Tests cover score direction, assurance freshness, lifecycle gates, finding dispo
 ## Portfolio boundaries
 
 Use Lab 1 for DORA/NIS2 applicability, Lab 8 for vulnerability management, Lab 11 for OT/ICS context and Lab 14 for enterprise IT governance. Keep Lab 7 focused on audit methodology, evidence, testing, findings, assurance and follow-up.
+
+
+## CSV and print-ready report output
+
+The standard-library CSV adapter validates an exact header and row types. Spreadsheet-facing exports prefix formula-leading text values (=, +, - or @) with an apostrophe to reduce formula-injection risk. The adapter reverses that specific prefix on import; therefore JSON is preferred where exact preservation of such leading text is required. Do not treat CSV as an evidence repository.
+
+`render_audit_report` creates a deterministic Markdown report containing scope, risk rationale, procedures, evidence references, findings, auditor recommendations, management responses, opinion, conclusion and limitations. Markup-sensitive text is escaped. Review the report before external distribution and verify that evidence references point to authorised records.
