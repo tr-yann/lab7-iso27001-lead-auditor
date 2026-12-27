@@ -63,8 +63,8 @@ Ce scénario fictif de formation à l’audit suppose qu’une organisation a mi
 
 ## Risk-based audit and assurance reference model
 
-- [Risk-based audit and assurance reference model (EN)](docs/RISK_BASED_AUDIT_ASSURANCE_EN.md)
-- [Modèle de référence pour l'audit et l'assurance fondés sur les risques (FR)](docs/RISK_BASED_AUDIT_ASSURANCE_FR.md)
+- [Risk-based audit and assurance reference model (EN)](docs/risk-based-audit-assurance_en.md)
+- [Modèle de référence pour l'audit et l'assurance fondés sur les risques (FR)](docs/risk-based-audit-assurance_fr.md)
 - `audit_assurance/`: deterministic risk scoring, lifecycle gates, strict JSON import/export and hash-linked event demonstration.
 - `tests/test_audit_assurance.py`: automated tests for the reference model.
 
