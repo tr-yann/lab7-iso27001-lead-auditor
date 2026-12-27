@@ -150,3 +150,53 @@ def test_hash_chain_detects_edit_but_does_not_authenticate_actor():
     changed = [dict(event) for event in events]
     changed[0]["actor"] = "forged"
     assert not verify_chain(changed)
+
+
+def test_csv_round_trip_and_spreadsheet_formula_hardening():
+    from audit_assurance import export_audit_universe_csv, import_audit_universe_csv
+
+    record = AuditItem("SYS-CSV", "=HYPERLINK(1)", "Owner", 4, 3, 2, 5, date(2026, 1, 1))
+    exported = export_audit_universe_csv([record])
+    assert "'=HYPERLINK(1)" in exported
+    assert import_audit_universe_csv(exported) == [record]
+
+
+def test_csv_rejects_wrong_headers_and_invalid_values():
+    from audit_assurance import import_audit_universe_csv
+
+    newline = chr(10)
+    with pytest.raises(ValueError, match="header"):
+        import_audit_universe_csv("id,name" + newline + "1,system" + newline)
+    header = ",".join([
+        "item_id", "name", "owner", "business_criticality", "impact", "likelihood",
+        "control_effectiveness", "last_assured",
+    ])
+    invalid_row = "A,System,Owner,high,3,3,3,2026-01-01"
+    with pytest.raises(ValueError, match="invalid score"):
+        import_audit_universe_csv(header + newline + invalid_row + newline)
+
+
+def test_print_report_includes_required_sections_and_escapes_markup():
+    from audit_assurance import render_audit_report
+
+    report = {
+        "audit_id": "AUD-01", "title": "Synthetic assurance report",
+        "scope": "<script>alert(1)</script>", "risk_rationale": "High business impact",
+        "procedures": ["Sampled privileged access"], "evidence_refs": ["EV-01"],
+        "findings": [finding()], "opinion": "Qualified", "conclusion": "Remediation is pending.",
+        "limitations": ["Synthetic training evidence only"],
+    }
+    output = render_audit_report(report)
+    for section in ("Scope", "Risk rationale", "Procedures", "Evidence references",
+                    "Findings", "Audit opinion", "Conclusion", "Limitations"):
+        assert f"## {section}" in output
+    assert "&lt;script&gt;" in output
+    assert "<script>" not in output
+    assert "Management accepts the recommendation." in output
+
+
+def test_print_report_rejects_missing_required_sections():
+    from audit_assurance import render_audit_report
+
+    with pytest.raises(ValueError, match="missing required field"):
+        render_audit_report({})

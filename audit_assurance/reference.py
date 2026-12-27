@@ -272,3 +272,122 @@ def verify_chain(events: list[dict[str, Any]]) -> bool:
             return False
         previous = event["digest"]
     return True
+
+
+def export_audit_universe_csv(items: list[AuditItem]) -> str:
+    """Export a spreadsheet-hardened CSV; JSON remains the lossless interchange format."""
+    import csv
+    import io
+
+    output = io.StringIO(newline="")
+    writer = csv.writer(output, lineterminator="\n")
+    writer.writerow([
+        "item_id", "name", "owner", "business_criticality", "impact",
+        "likelihood", "control_effectiveness", "last_assured",
+    ])
+    seen: set[str] = set()
+    for item in items:
+        if item.item_id in seen:
+            raise ValueError(f"duplicate item_id: {item.item_id}")
+        seen.add(item.item_id)
+        text_fields = (item.item_id, item.name, item.owner)
+        safe_fields = tuple("'" + value if value.startswith(("=", "+", "-", "@")) else value for value in text_fields)
+        writer.writerow([
+            *safe_fields, item.business_criticality, item.impact, item.likelihood,
+            item.control_effectiveness, item.last_assured.isoformat() if item.last_assured else "",
+        ])
+    return output.getvalue()
+
+
+def import_audit_universe_csv(raw: str) -> list[AuditItem]:
+    """Import bounded CSV with an exact header, strict values and unique identifiers."""
+    import csv
+    import io
+
+    if len(raw.encode("utf-8")) > MAX_IMPORT_BYTES:
+        raise ValueError("CSV import exceeds the 1 MB size limit")
+    reader = csv.DictReader(io.StringIO(raw, newline=""))
+    expected = [
+        "item_id", "name", "owner", "business_criticality", "impact",
+        "likelihood", "control_effectiveness", "last_assured",
+    ]
+    if reader.fieldnames != expected:
+        raise ValueError("CSV header does not match the documented schema")
+    items: list[AuditItem] = []
+    for row in reader:
+        if None in row or any(value is None for value in row.values()):
+            raise ValueError("CSV row has missing or extra columns")
+        text_values = [row["item_id"], row["name"], row["owner"]]
+        text_values = [
+            value[1:] if value.startswith("'") and len(value) > 1 and value[1] in "=+-@" else value
+            for value in text_values
+        ]
+        try:
+            scores = [int(row[key]) for key in (
+                "business_criticality", "impact", "likelihood", "control_effectiveness"
+            )]
+            assured = date.fromisoformat(row["last_assured"]) if row["last_assured"] else None
+        except ValueError as exc:
+            raise ValueError("CSV contains an invalid score or ISO date") from exc
+        items.append(AuditItem(*text_values, *scores, assured))
+    if len({item.item_id for item in items}) != len(items):
+        raise ValueError("CSV contains duplicate item_id values")
+    return items
+
+
+def _report_text(value: Any) -> str:
+    """Escape markup-sensitive characters before producing a portable Markdown report."""
+    import html
+
+    escaped = html.escape(str(value), quote=True)
+    for character in ("\\", "\`", "*", "_", "[", "]", "|"):
+        escaped = escaped.replace(character, "\\" + character)
+    return escaped.replace("\r", "").replace("\n", " ")
+
+
+def render_audit_report(report: dict[str, Any]) -> str:
+    """Generate a deterministic, print-ready Markdown report from validated report data."""
+    required = ("audit_id", "title", "scope", "risk_rationale", "procedures",
+                "evidence_refs", "findings", "opinion", "conclusion", "limitations")
+    for key in required:
+        if key not in report:
+            raise ValueError(f"report is missing required field: {key}")
+    for key in ("audit_id", "title", "scope", "risk_rationale", "opinion", "conclusion"):
+        if not isinstance(report[key], str) or not report[key].strip():
+            raise ValueError(f"report field {key} must be a non-empty string")
+    for key in ("procedures", "evidence_refs", "findings", "limitations"):
+        if not isinstance(report[key], list):
+            raise ValueError(f"report field {key} must be a list")
+    if not all(isinstance(item, str) for item in report["procedures"] + report["evidence_refs"] + report["limitations"]):
+        raise ValueError("procedures, evidence references and limitations must contain strings")
+    if not all(isinstance(finding, Finding) for finding in report["findings"]):
+        raise ValueError("findings must contain validated Finding records")
+
+    lines = [
+        f"# {_report_text(report['title'])}", "",
+        f"- **Audit ID:** {_report_text(report['audit_id'])}", "",
+        "## Scope", "", _report_text(report["scope"]), "",
+        "## Risk rationale", "", _report_text(report["risk_rationale"]), "",
+        "## Procedures", "",
+    ]
+    lines.extend([f"- {_report_text(value)}" for value in report["procedures"]] or ["- No procedures recorded."])
+    lines.extend(["", "## Evidence references", ""])
+    lines.extend([f"- {_report_text(value)}" for value in report["evidence_refs"]] or ["- No evidence references recorded."])
+    lines.extend(["", "## Findings", "",
+                  "| ID | Status | Owner | Target date | Auditor recommendation | Management response |",
+                  "| --- | --- | --- | --- | --- | --- |"])
+    for finding in report["findings"]:
+        due = finding.due_date.isoformat() if finding.due_date else "Not set"
+        cells = (
+            finding.finding_id, finding.status, finding.owner, due,
+            finding.auditor_recommendation, finding.management_response,
+        )
+        lines.append("| " + " | ".join(_report_text(value) for value in cells) + " |")
+    if not report["findings"]:
+        lines.append("| None recorded | - | - | - | - | - |")
+    lines.extend(["", "## Audit opinion", "", _report_text(report["opinion"]), "",
+                  "## Conclusion", "", _report_text(report["conclusion"]), "",
+                  "## Limitations", ""])
+    lines.extend([f"- {_report_text(value)}" for value in report["limitations"]] or ["- No additional limitations recorded."])
+    lines.append("")
+    return "\\n".join(lines)
