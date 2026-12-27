@@ -164,13 +164,16 @@ def test_csv_round_trip_and_spreadsheet_formula_hardening():
 def test_csv_rejects_wrong_headers_and_invalid_values():
     from audit_assurance import import_audit_universe_csv
 
+    newline = chr(10)
     with pytest.raises(ValueError, match="header"):
-        import_audit_universe_csv("id,name\\n1,system\\n")
+        import_audit_universe_csv("id,name" + newline + "1,system" + newline)
+    header = ",".join([
+        "item_id", "name", "owner", "business_criticality", "impact", "likelihood",
+        "control_effectiveness", "last_assured",
+    ])
+    invalid_row = "A,System,Owner,high,3,3,3,2026-01-01"
     with pytest.raises(ValueError, match="invalid score"):
-        import_audit_universe_csv(
-            "item_id,name,owner,business_criticality,impact,likelihood,control_effectiveness,last_assured\\n"
-            "A,System,Owner,high,3,3,3,2026-01-01\\n"
-        )
+        import_audit_universe_csv(header + newline + invalid_row + newline)
 
 
 def test_print_report_includes_required_sections_and_escapes_markup():
