@@ -280,7 +280,7 @@ def export_audit_universe_csv(items: list[AuditItem]) -> str:
     import io
 
     output = io.StringIO(newline="")
-    writer = csv.writer(output, lineterminator="\\n")
+    writer = csv.writer(output, lineterminator="\n")
     writer.writerow([
         "item_id", "name", "owner", "business_criticality", "impact",
         "likelihood", "control_effectiveness", "last_assured",
