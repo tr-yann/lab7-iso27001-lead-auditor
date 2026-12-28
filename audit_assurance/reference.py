@@ -4,8 +4,9 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import re
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime
 from typing import Any
 
 MAX_IMPORT_BYTES = 1_000_000
@@ -391,3 +392,83 @@ def render_audit_report(report: dict[str, Any]) -> str:
     lines.extend([f"- {_report_text(value)}" for value in report["limitations"]] or ["- No additional limitations recorded."])
     lines.append("")
     return "\\n".join(lines)
+
+
+@dataclass(frozen=True)
+class EvidenceRecord:
+    """Metadata-only evidence manifest; the evidence payload remains in its approved repository."""
+
+    evidence_id: str
+    control_reference: str
+    source_system: str
+    collected_by: str
+    collected_at: datetime
+    media_type: str
+    classification: str
+    retention_until: date
+    content_sha256: str
+    limitations: str = ""
+
+    def __post_init__(self) -> None:
+        required = (
+            ("evidence_id", self.evidence_id, 64),
+            ("control_reference", self.control_reference, 120),
+            ("source_system", self.source_system, 160),
+            ("collected_by", self.collected_by, 120),
+            ("media_type", self.media_type, 120),
+            ("classification", self.classification, 40),
+        )
+        for field, value, limit in required:
+            if not isinstance(value, str) or not value.strip() or len(value) > limit:
+                raise ValueError(f"{field} must contain 1 to {limit} non-whitespace characters")
+        if not isinstance(self.collected_at, datetime) or self.collected_at.tzinfo is None:
+            raise ValueError("collected_at must be a timezone-aware datetime")
+        if self.collected_at.utcoffset() is None:
+            raise ValueError("collected_at must have a defined UTC offset")
+        if not isinstance(self.retention_until, date):
+            raise ValueError("retention_until must be a date")
+        if not isinstance(self.content_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", self.content_sha256):
+            raise ValueError("content_sha256 must be a lowercase SHA-256 digest")
+        if not isinstance(self.limitations, str):
+            raise ValueError("limitations must be a string")
+
+
+def create_evidence_record(
+    evidence_id: str,
+    control_reference: str,
+    source_system: str,
+    collected_by: str,
+    collected_at: datetime,
+    media_type: str,
+    classification: str,
+    retention_until: date,
+    content: bytes,
+    limitations: str = "",
+) -> EvidenceRecord:
+    """Create a metadata-only SHA-256 manifest for evidence held elsewhere.
+
+    The function never persists or returns the evidence payload. A digest
+    detects content changes but does not establish source authenticity,
+    collector identity, completeness or legal admissibility.
+    """
+    if not isinstance(content, bytes) or not content:
+        raise ValueError("evidence content must be non-empty bytes")
+    return EvidenceRecord(
+        evidence_id=evidence_id,
+        control_reference=control_reference,
+        source_system=source_system,
+        collected_by=collected_by,
+        collected_at=collected_at,
+        media_type=media_type,
+        classification=classification,
+        retention_until=retention_until,
+        content_sha256=hashlib.sha256(content).hexdigest(),
+        limitations=limitations,
+    )
+
+
+def verify_evidence_integrity(record: EvidenceRecord, content: bytes) -> bool:
+    """Compare evidence bytes with the recorded digest; this is not authentication."""
+    if not isinstance(record, EvidenceRecord) or not isinstance(content, bytes):
+        raise TypeError("an EvidenceRecord and bytes payload are required")
+    return hashlib.sha256(content).hexdigest() == record.content_sha256
