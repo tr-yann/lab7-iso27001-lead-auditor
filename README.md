@@ -56,6 +56,11 @@ Ce scénario fictif de formation à l’audit suppose qu’une organisation a mi
 
 - [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
 
+## Evidence provenance and integrity
+
+- [Evidence provenance and integrity manifest (EN/FR)](05-governance/evidence-provenance-integrity_en_fr.md)
+- The reference model records metadata and SHA-256 digests only. Evidence payloads remain in an approved repository; digest matching is not source authentication or proof of admissibility.
+
 ## Audit workpapers and sampling
 
 - [Risk and control matrix and audit sampling guide (EN)](03-implementation/risk-control-matrix-and-sampling_en.md)
