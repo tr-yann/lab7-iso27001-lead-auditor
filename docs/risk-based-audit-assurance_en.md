@@ -10,14 +10,14 @@ This bilingual extension adds a deterministic Python reference model to the fict
 
 Each audit-universe item records an owner, business criticality, impact, likelihood, control effectiveness and last-assurance date. Ratings use a 1-to-5 scale; a missing assurance date is stale.
 
-- Inherent risk = (impact × likelihood / 25) × 100.
+- Inherent risk = (impact x likelihood / 25) x 100.
 - Control effectiveness is 1 (ineffective) to 5 (strong).
-- Control adjustment = 0.2 + 0.8 × ((5 - effectiveness) / 4).
-- Residual risk = inherent risk × control adjustment.
+- Control adjustment = 0.2 + 0.8 x ((5 - effectiveness) / 4).
+- Residual risk = inherent risk x control adjustment.
 
 The adjustment ranges from 1.0 to 0.2, so stronger controls reduce modelled residual risk without reducing it to zero. This is a prioritisation heuristic, not a loss estimate or replacement for a documented risk assessment.
 
-Assurance freshness is separate: min(age in days / stale threshold, 1) × 100. Default priority weights are residual risk 60%, criticality 25%, freshness 15%; weights must total 100%. The default stale threshold is 365 days. Calibrate all values to the audit universe and risk appetite. A completed audit refreshes only the assurance date; it does not silently reduce risk factors.
+Assurance freshness is separate: min(age in days / stale threshold, 1) x 100. Default priority weights are residual risk 60%, criticality 25%, freshness 15%; weights must total 100%. The default stale threshold is 365 days. Calibrate all values to the audit universe and risk appetite. A completed audit refreshes only the assurance date; it does not silently reduce risk factors.
 
 ## Lifecycle and findings
 
