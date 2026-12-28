@@ -1,28 +1,35 @@
-# Portfolio Pathway Mapping / Cartographie des parcours
+# lab7-iso27001-lead-auditor — Dual-door pathway application / Application aux parcours des deux portes
 
-**Status / Statut:** Planned portfolio enhancement. This maps intended applications; it does not claim all deliverables are complete or validated. / Amélioration prévue. Ce document décrit les usages visés et ne prétend pas que tous les livrables sont achevés ou validés.
+**Professional identity / Identité professionnelle:** A primary; B supporting.
 
-## Identity / Identité
-- **Primary door / Porte principale:** A
-- **Scope / Périmètre:** Audit programme, evidence register, sampling, control tests, findings, corrective actions and management review; governance and internal-control assurance.
+## Scope / Périmètre
+
+Risk-based management-system auditing, ISO/IEC 27001 assurance, sampling, evidence provenance, findings, corrective action and management review.
 
 ## Five pathways / Cinq parcours
-- **Employment / Emploi:** ISMS/audit leadership
-- **Entrepreneurship and consulting / Entrepreneuriat et conseil:** readiness and internal-control assessment
-- **Doctoral research / Recherche doctorale:** governance assurance and control effectiveness
-- **Institutional and international / Institutionnel et international:** accountability across programmes
-- **Investment and enterprise development / Investissement et développement d'entreprise:** governance maturity and investment oversight.
 
-## Expected evidence / Preuves attendues
-- Executive case study with problem, scope, approach, decisions, evidence and limitations / Étude de cas exécutive avec problème, périmètre, démarche, décisions, preuves et limites.
-- Reproducible implementation or documented analytical method / Mise en œuvre reproductible ou méthode d'analyse documentée.
-- Validation record distinguishing tests, simulation, live-context validation and independent review / Relevé distinguant tests, simulation, validation en contexte et revue indépendante.
-- Consulting scope, assumptions, exclusions, client inputs and deliverables where relevant / Périmètre conseil, hypothèses, exclusions, contributions du client et livrables.
-- Research note only where question, sources, methodology and ethics are defensible / Note de recherche uniquement si question, sources, méthode et éthique sont défendables.
+| Pathway | Status | Subject-specific evidence and intended output |
+|---|---|---|
+| EMP | **Primary** | Lead auditor/RSSI case: audit programme, risk-based sampling, evidence evaluation, findings, management response and audit opinion. |
+| CONSULT | **Primary** | Scoped ISO 27001 readiness or internal-audit service: criteria, audit plan, evidence register, sampling, findings, corrective actions and report. |
+| PHD | **Supporting** | Research direction on evidence quality, assurance practices and governance effectiveness in information-security management systems. |
+| INST | **Primary** | Institutional assurance and auditability for public, donor-funded or multi-stakeholder programmes, with clear independence boundaries. |
+| ENTERPRISE | **Supporting** | Internal-control assurance for investment oversight, acquisition diligence, governance and supplier assurance. |
 
-## Boundaries / Limites
-Do not claim certification, accredited audit status or client audit work from a portfolio simulation.
+## Implemented or documented evidence / Preuves implémentées ou documentées
 
-Do not present portfolio artefacts as prior client delivery, production deployment, certification, academic credit or completed empirical research unless evidenced. Label synthetic data, simulations and desk research. / Ne pas présenter les artefacts comme des missions client, déploiements en production, certifications, crédits académiques ou recherches empiriques achevées sans preuves. Identifier les données synthétiques, simulations et recherches documentaires.
+Deterministic audit-assurance reference model, risk scoring, lifecycle gates, strict imports, sampling guidance, evidence-integrity manifest and report generation.
 
-See the [Dual-Track Professional Portfolio Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for shared standards and completion gates.
+## Assurance boundaries / Limites d'assurance
+
+Synthetic training scenario only. SHA-256 integrity checking does not authenticate evidence or prove admissibility. No certification audit or real organisation audit is claimed.
+
+Portfolio artefacts are not prior client engagements, production deployments, certifications, academic credits or completed empirical research unless separately evidenced. Synthetic fixtures, simulations and desk research must remain labelled.
+
+Les artefacts du portfolio ne constituent pas des missions client antérieures, des déploiements en production, des certifications, des crédits académiques ou des recherches empiriques achevées sans preuves distinctes. Les fixtures synthétiques, simulations et recherches documentaires doivent rester identifiées.
+
+## Governing matrix / Matrice de référence
+
+See the [Dual-Door Portfolio Pathway Matrix](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) and [Master Specification](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) for shared definitions, MSc IBM alignment, research boundaries and completion gates.
+
+Voir la [matrice des parcours du portfolio à double identité](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_PATHWAY_MATRIX_EN_FR.md) et la [spécification directrice](https://github.com/tr-yann/tr-yann/blob/main/docs/PORTFOLIO_MASTER_SPEC_EN.md) pour les définitions communes, la correspondance MSc IBM, les limites de recherche et les critères de clôture.
