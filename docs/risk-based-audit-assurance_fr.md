@@ -10,14 +10,14 @@ Cette extension bilingue ajoute un modèle de référence Python déterministe a
 
 Chaque élément de l'univers d'audit comporte un responsable, une criticité métier, un impact, une vraisemblance, une efficacité des contrôles et une date de dernière assurance. Les notations utilisent une échelle de 1 à 5 ; une date d'assurance absente est considérée comme obsolète.
 
-- Risque inhérent = (impact × vraisemblance / 25) × 100.
+- Risque inhérent = (impact x vraisemblance / 25) x 100.
 - Efficacité des contrôles : 1 (inefficace) à 5 (forte).
-- Facteur de contrôle = 0,2 + 0,8 × ((5 - efficacité) / 4).
-- Risque résiduel = risque inhérent × facteur de contrôle.
+- Facteur de contrôle = 0,2 + 0,8 x ((5 - efficacité) / 4).
+- Risque résiduel = risque inhérent x facteur de contrôle.
 
 Le facteur varie de 1,0 à 0,2. Des contrôles plus efficaces réduisent le risque résiduel modélisé sans le ramener à zéro. Il s'agit d'une heuristique de priorisation, et non d'une estimation des pertes ou d'un remplacement d'une analyse des risques documentée.
 
-La fraîcheur de l'assurance est séparée : min(âge en jours / seuil, 1) × 100. Les poids par défaut sont de 60 % pour le risque résiduel, 25 % pour la criticité et 15 % pour la fraîcheur ; ils doivent totaliser 100 %. Le seuil par défaut est de 365 jours. Calibrez ces valeurs selon l'univers d'audit et l'appétence au risque. Un audit achevé actualise uniquement la date d'assurance, sans réduire automatiquement les facteurs de risque.
+La fraîcheur de l'assurance est séparée : min(âge en jours / seuil, 1) x 100. Les poids par défaut sont de 60 % pour le risque résiduel, 25 % pour la criticité et 15 % pour la fraîcheur ; ils doivent totaliser 100 %. Le seuil par défaut est de 365 jours. Calibrez ces valeurs selon l'univers d'audit et l'appétence au risque. Un audit achevé actualise uniquement la date d'assurance, sans réduire automatiquement les facteurs de risque.
 
 ## Cycle d'audit et constats
 
