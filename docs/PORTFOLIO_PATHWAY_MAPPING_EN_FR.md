@@ -1,4 +1,4 @@
-# lab7-iso27001-lead-auditor — Dual-door pathway application / Application aux parcours des deux portes
+# lab7-iso27001-lead-auditor - Dual-door pathway application / Application aux parcours des deux portes
 
 **Professional identity / Identité professionnelle:** A primary; B supporting.
 
