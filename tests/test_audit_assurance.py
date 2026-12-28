@@ -1,10 +1,11 @@
 import json
-from datetime import date
+from datetime import date, datetime, timezone
 
 import pytest
 
 from audit_assurance import (
-    AuditItem, Finding, RiskWeights, TransitionError, append_event,
+    AuditItem, EvidenceRecord, Finding, RiskWeights, TransitionError, append_event,
+    create_evidence_record, verify_evidence_integrity,
     export_audit_universe, import_audit_universe, record_assurance_completion,
     score_item, validate_finding, validate_transition, verify_chain,
 )
@@ -200,3 +201,49 @@ def test_print_report_rejects_missing_required_sections():
 
     with pytest.raises(ValueError, match="missing required field"):
         render_audit_report({})
+
+
+def test_evidence_manifest_records_digest_and_detects_content_change():
+    payload = b"synthetic privileged-access review evidence"
+    record = create_evidence_record(
+        evidence_id="EV-2026-001",
+        control_reference="A.5.18",
+        source_system="Identity governance platform",
+        collected_by="Internal auditor",
+        collected_at=datetime(2026, 12, 27, 10, 30, tzinfo=timezone.utc),
+        media_type="application/pdf",
+        classification="confidential",
+        retention_until=date(2031, 12, 27),
+        content=payload,
+        limitations="Synthetic evidence; source authenticity not independently verified.",
+    )
+    assert verify_evidence_integrity(record, payload)
+    assert not verify_evidence_integrity(record, payload + b" altered")
+    assert len(record.content_sha256) == 64
+
+
+def test_evidence_manifest_rejects_naive_timestamp_and_empty_payload():
+    with pytest.raises(ValueError, match="timezone-aware"):
+        EvidenceRecord(
+            evidence_id="EV-1",
+            control_reference="A.5.18",
+            source_system="IAM",
+            collected_by="Auditor",
+            collected_at=datetime(2026, 12, 27, 10, 30),
+            media_type="application/pdf",
+            classification="confidential",
+            retention_until=date(2031, 12, 27),
+            content_sha256="a" * 64,
+        )
+    with pytest.raises(ValueError, match="non-empty bytes"):
+        create_evidence_record(
+            evidence_id="EV-1",
+            control_reference="A.5.18",
+            source_system="IAM",
+            collected_by="Auditor",
+            collected_at=datetime(2026, 12, 27, 10, 30, tzinfo=timezone.utc),
+            media_type="application/pdf",
+            classification="confidential",
+            retention_until=date(2031, 12, 27),
+            content=b"",
+        )
