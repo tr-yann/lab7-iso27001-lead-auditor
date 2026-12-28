@@ -1,6 +1,6 @@
 # Risk-Based Audit and Assurance Reference Model
 
-[Version française](risk-based-audit-assurance_fr.md)
+[Version française](risk-based-audit-assurance.fr.md)
 
 ## Purpose and boundaries
 

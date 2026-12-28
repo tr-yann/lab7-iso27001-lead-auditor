@@ -1,4 +1,4 @@
-[Read in English](audit-methodology_en.md) | Version Française
+[Read in English](audit-methodology.en.md) | Version Française
 
 # Méthodologie d'audit (fondée sur l'ISO 19011)
 

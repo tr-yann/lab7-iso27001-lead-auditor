@@ -1,4 +1,4 @@
-[English version](risk-control-matrix-and-sampling_en.md)
+[English version](risk-control-matrix-and-sampling.en.md)
 
 # Matrice des risques et contrôles et guide d'échantillonnage d'audit
 

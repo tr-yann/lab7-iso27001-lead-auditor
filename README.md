@@ -1,4 +1,4 @@
-﻿# Lab 7: ISO 27001 Lead Auditor Simulation
+# Lab 7: ISO 27001 Lead Auditor Simulation
 
 [English](#english-version) | [Français](#french-version)
 
@@ -54,22 +54,22 @@ Ce scénario fictif de formation à l’audit suppose qu’une organisation a mi
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 ## Evidence provenance and integrity
 
-- [Evidence provenance and integrity manifest (EN/FR)](05-governance/evidence-provenance-integrity_en_fr.md)
+- [Evidence provenance and integrity manifest (EN/FR)](05-governance/evidence-provenance-integrity.en-fr.md)
 - The reference model records metadata and SHA-256 digests only. Evidence payloads remain in an approved repository; digest matching is not source authentication or proof of admissibility.
 
 ## Audit workpapers and sampling
 
-- [Risk and control matrix and audit sampling guide (EN)](03-implementation/risk-control-matrix-and-sampling_en.md)
-- [Matrice des risques et contrôles et guide d'échantillonnage (FR)](03-implementation/risk-control-matrix-and-sampling_fr.md)
+- [Risk and control matrix and audit sampling guide (EN)](03-implementation/risk-control-matrix-and-sampling.en.md)
+- [Matrice des risques et contrôles et guide d'échantillonnage (FR)](03-implementation/risk-control-matrix-and-sampling.fr.md)
 
 ## Risk-based audit and assurance reference model
 
-- [Risk-based audit and assurance reference model (EN)](docs/risk-based-audit-assurance_en.md)
-- [Modèle de référence pour l'audit et l'assurance fondés sur les risques (FR)](docs/risk-based-audit-assurance_fr.md)
+- [Risk-based audit and assurance reference model (EN)](docs/risk-based-audit-assurance.en.md)
+- [Modèle de référence pour l'audit et l'assurance fondés sur les risques (FR)](docs/risk-based-audit-assurance.fr.md)
 - `audit_assurance/`: deterministic risk scoring, lifecycle gates, strict JSON/CSV import-export, print-ready Markdown report generation and hash-linked event demonstration.
 - `tests/test_audit_assurance.py`: automated tests for the reference model.
 

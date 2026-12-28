@@ -1,4 +1,4 @@
-﻿[Lire en Français](soc2-trust-services-mapping_fr.md) | English Version
+[Lire en Français](soc2-trust-services-mapping.fr.md) | English Version
 
 # SOC 2 Trust Services Criteria vs ISO 27001 Mapping
 

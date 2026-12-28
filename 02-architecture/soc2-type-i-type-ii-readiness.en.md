@@ -1,4 +1,4 @@
-﻿[Lire en Français](soc2-type-i-type-ii-readiness_fr.md) | English Version
+[Lire en Français](soc2-type-i-type-ii-readiness.fr.md) | English Version
 
 # SOC 2 Type I and Type II Readiness Checklist
 

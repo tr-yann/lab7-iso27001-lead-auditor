@@ -1,4 +1,4 @@
-﻿[Read in English](audit-checklist_en.md) | Version Française
+[Read in English](audit-checklist.en.md) | Version Française
 
 # Checklist d'audit ISO 27001:2022
 

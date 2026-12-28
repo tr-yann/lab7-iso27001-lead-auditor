@@ -1,6 +1,6 @@
 # Modèle de référence pour l'audit et l'assurance fondés sur les risques
 
-[English version](risk-based-audit-assurance_en.md)
+[English version](risk-based-audit-assurance.en.md)
 
 ## Objet et limites
 

@@ -1,4 +1,4 @@
-[Version française](risk-control-matrix-and-sampling_fr.md)
+[Version française](risk-control-matrix-and-sampling.fr.md)
 
 # Risk and Control Matrix and Audit Sampling Guide
 
