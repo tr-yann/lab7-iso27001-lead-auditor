@@ -12,7 +12,7 @@ Chaque élément de l'univers d'audit comporte un responsable, une criticité m�
 
 - Risque inhérent = (impact × vraisemblance / 25) × 100.
 - Efficacité des contrôles : 1 (inefficace) à 5 (forte).
-- Facteur de contrôle = 0,2 + 0,8 × ((5 − efficacité) / 4).
+- Facteur de contrôle = 0,2 + 0,8 × ((5 - efficacité) / 4).
 - Risque résiduel = risque inhérent × facteur de contrôle.
 
 Le facteur varie de 1,0 à 0,2. Des contrôles plus efficaces réduisent le risque résiduel modélisé sans le ramener à zéro. Il s'agit d'une heuristique de priorisation, et non d'une estimation des pertes ou d'un remplacement d'une analyse des risques documentée.
