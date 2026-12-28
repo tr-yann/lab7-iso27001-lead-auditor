@@ -12,7 +12,7 @@ Each audit-universe item records an owner, business criticality, impact, likelih
 
 - Inherent risk = (impact × likelihood / 25) × 100.
 - Control effectiveness is 1 (ineffective) to 5 (strong).
-- Control adjustment = 0.2 + 0.8 × ((5 − effectiveness) / 4).
+- Control adjustment = 0.2 + 0.8 × ((5 - effectiveness) / 4).
 - Residual risk = inherent risk × control adjustment.
 
 The adjustment ranges from 1.0 to 0.2, so stronger controls reduce modelled residual risk without reducing it to zero. This is a prioritisation heuristic, not a loss estimate or replacement for a documented risk assessment.
