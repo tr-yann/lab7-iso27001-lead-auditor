@@ -1,6 +1,8 @@
 """Deterministic audit-assurance reference model."""
 from .reference import (
     AuditItem,
+    EvidenceRecord,
+    create_evidence_record,
     Finding,
     RiskWeights,
     TransitionError,
@@ -15,10 +17,13 @@ from .reference import (
     validate_finding,
     validate_transition,
     verify_chain,
+    verify_evidence_integrity,
 )
 
 __all__ = [
     "AuditItem",
+    "EvidenceRecord",
+    "create_evidence_record",
     "Finding",
     "RiskWeights",
     "TransitionError",
@@ -33,4 +38,5 @@ __all__ = [
     "validate_finding",
     "validate_transition",
     "verify_chain",
+    "verify_evidence_integrity",
 ]
